@@ -1,6 +1,10 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
 <title>Nature Brique ERP</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 26'%3E%3Cg fill='%23a8401d'%3E%3Crect width='17' height='7' rx='1'/%3E%3Crect x='19' width='17' height='7' rx='1'/%3E%3Crect y='9.5' width='7.5' height='7' rx='1'/%3E%3Crect x='9.5' y='9.5' width='17' height='7' rx='1'/%3E%3Crect x='28.5' y='9.5' width='7.5' height='7' rx='1'/%3E%3Crect y='19' width='17' height='7' rx='1'/%3E%3Crect x='19' y='19' width='17' height='7' rx='1'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout : rail sombre « four » à gauche, une seule zone de travail qui défile ; les listes s'ouvrent en fiche sur place. */
@@ -223,21 +227,6 @@ body.noadm [data-adm]{display:none!important}
 .res small{color:var(--muted)}
 .cat td{padding:6px 5px}
 body.nopdf [data-pdf]{display:none!important}
-.nav-sec{font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--rail-muted);padding:16px 11px 5px;font-weight:600}
-.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.qa-b{all:unset;box-sizing:border-box;cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
-.qa-b:hover{border-color:var(--accent)}
-.qa-b:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.qa-b b{font-weight:600;color:var(--ink)}
-.qa-b span{font-size:.82rem;color:var(--ink-2)}
-.qa-b.main{background:var(--accent);border-color:var(--accent)}
-.qa-b.main b,.qa-b.main span{color:var(--accent-ink)}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
-.calc{background:var(--surface-2);border-radius:8px;padding:9px 12px;font-size:.86rem;color:var(--ink-2)}
-.login{position:fixed;inset:0;z-index:70;background:var(--bg);display:grid;place-items:center;padding:16px;overflow:auto}
-.lg-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);width:min(400px,100%);padding:26px;display:flex;flex-direction:column;gap:14px}
-.lo{all:unset;cursor:pointer;color:var(--rail-ink);text-decoration:underline;font-size:.76rem;display:inline-block;margin-top:4px}
-.lo:focus-visible{outline:2px solid var(--rail-ink);outline-offset:2px}
 
 @media (max-width:900px){
   .edit{grid-template-columns:minmax(0,1fr)}
@@ -250,7 +239,6 @@ body.nopdf [data-pdf]{display:none!important}
   .nav button{padding:7px 11px}
   .nav button[aria-current="page"]{box-shadow:inset 0 -3px 0 var(--accent)}
   .nav .count{display:none}
-  .nav-sec{display:none}
   .rail-foot{margin-top:0}
   h1{font-size:1.45rem}
   .prow{grid-template-columns:minmax(0,1fr)}
@@ -259,7 +247,10 @@ body.nopdf [data-pdf]{display:none!important}
   .jr .btn{grid-column:3}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+[hidden]{display:none!important}
 </style>
+</head>
+<body>
 
 <div class="shell">
   <aside class="rail">
@@ -274,39 +265,126 @@ body.nopdf [data-pdf]{display:none!important}
   </aside>
   <main id="main" tabindex="-1"></main>
 </div>
-<div id="login" class="login" hidden>
-  <form class="lg-card" id="lg-form" novalidate>
-    <div class="brand" style="padding:0"><svg width="36" height="26" viewBox="0 0 36 26" aria-hidden="true"><g fill="var(--accent)"><rect x="0" y="0" width="17" height="7" rx="1"/><rect x="19" y="0" width="17" height="7" rx="1"/><rect x="0" y="9.5" width="7.5" height="7" rx="1"/><rect x="9.5" y="9.5" width="17" height="7" rx="1"/><rect x="28.5" y="9.5" width="7.5" height="7" rx="1"/><rect x="0" y="19" width="17" height="7" rx="1"/><rect x="19" y="19" width="17" height="7" rx="1"/></g></svg><div><strong style="font-family:var(--font-display);font-size:1.15rem">Nature Brique</strong><br><span class="hint">Devis · Fabrication</span></div></div>
-    <h1>Connexion</h1>
-    <label class="f">E-mail<input class="in" id="lg-mail" type="email" autocomplete="username" required></label>
-    <label class="f">Mot de passe<input class="in" id="lg-pwd" type="password" autocomplete="current-password" required></label>
-    <p class="err" id="lg-err" hidden></p>
-    <button class="btn primary" type="submit" id="lg-go">Se connecter</button>
-    <button class="btn ghost" type="button" id="lg-forgot">Mot de passe oublié ?</button>
-    <p class="hint">Accès réservé à l'équipe de Nature Brique. Votre compte est créé par un administrateur.</p>
-  </form>
-</div>
 <div id="dlg" class="modal" role="dialog" aria-modal="true" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <div id="tip" hidden></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 <script>
-/* Configuration Firebase du projet erp-nature-brique : valeurs publiques, non secrètes.
-   La protection des données vient de la connexion et des règles firestore.rules. */
+// Configuration Firebase du projet erp-nature-brique (valeurs publiques, non secrètes :
+// la sécurité est assurée par firestore.rules et par la connexion).
 window.FIREBASE_CONFIG = {
-  apiKey: "AIzaSyCSOzAzEl__EqpBOTEkRq0UYeQaI3d4b4A",
-  authDomain: "erp-nature-brique-d68f3.firebaseapp.com",
-  projectId: "erp-nature-brique-d68f3",
-  storageBucket: "erp-nature-brique-d68f3.firebasestorage.app",
-  messagingSenderId: "624599707229",
-  appId: "1:624599707229:web:73477fdaad0a15ca7be7b4"
+  apiKey: "AIzaSyA5syctebFq1WOaj99s7XbKd41McB5YhVA",
+  authDomain: "erp-nature-brique.firebaseapp.com",
+  projectId: "erp-nature-brique",
+  storageBucket: "erp-nature-brique.firebasestorage.app",
+  messagingSenderId: "325849659757",
+  appId: "1:325849659757:web:14157d9b66ff4e78688264"
 };
-/* Compte propriétaire : toujours administrateur. Créez-le d'abord dans la console Firebase (Authentication). */
-window.OWNER_EMAIL = "franck.kidjo@naturebrique.com";
+
+</script>
+<script>
+/* Adaptateur Firebase : fournit à l'application les services "db", "user" et "downloads"
+   (connexion e-mail + mot de passe, Firestore, téléchargement de PDF). */
+(function(){
+  'use strict';
+  const cfg = window.FIREBASE_CONFIG || {};
+  const el = (h) => { const d = document.createElement('div'); d.innerHTML = h.trim(); return d.firstChild; };
+  const ERR = {
+    'auth/invalid-credential':'E-mail ou mot de passe incorrect.', 'auth/wrong-password':'E-mail ou mot de passe incorrect.',
+    'auth/user-not-found':'E-mail ou mot de passe incorrect.', 'auth/invalid-email':'Adresse e-mail invalide.',
+    'auth/too-many-requests':'Trop de tentatives. Patientez quelques minutes ou réinitialisez le mot de passe.',
+    'auth/network-request-failed':'Pas de connexion internet.', 'auth/user-disabled':'Ce compte est désactivé.',
+    'auth/email-already-in-use':'Cette adresse e-mail a déjà un compte.', 'auth/weak-password':'Mot de passe trop court (8 caractères minimum).'
+  };
+  const msg = e => ERR[e && e.code] || ('Erreur : ' + ((e && e.message) || e));
+
+  const css = document.createElement('style');
+  css.textContent = `.fbw{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:16px;background:var(--bg,#faf6f1);color:var(--ink,#2b2420);font-family:'IBM Plex Sans',system-ui,sans-serif}
+  .fbw form,.fbw .box{width:min(380px,100%);background:var(--surface,#fff);border:1px solid var(--line,#e4dad0);border-radius:12px;padding:26px;display:grid;gap:12px}
+  .fbw h1{font:700 1.35rem 'Bricolage Grotesque',system-ui,sans-serif;margin:0}
+  .fbw p{margin:0;font-size:.9rem;color:var(--muted,#6d625a)} .fbw label{display:grid;gap:4px;font-size:.85rem;font-weight:500}
+  .fbw input{font:inherit;padding:10px 11px;border:1px solid var(--line,#cdbfb2);border-radius:8px;background:var(--surface,#fff);color:inherit}
+  .fbw button{font:inherit;font-weight:600;padding:11px;border-radius:8px;border:0;background:var(--accent,#b4532a);color:#fff;cursor:pointer}
+  .fbw button.l{background:none;color:var(--accent,#b4532a);padding:4px;font-weight:500} .fbw .e{color:#b3261e;font-size:.85rem;min-height:1.1em}
+  .fbout{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;padding:0;margin-left:8px;opacity:.85}`;
+  document.head.appendChild(css);
+
+  if (!cfg.apiKey || cfg.apiKey === 'REMPLACER'){
+    document.body.appendChild(el('<div class="fbw"><div class="box"><h1>Configuration manquante</h1><p>Renseignez public/firebase-config.js avec la configuration de votre projet Firebase (voir README).</p></div></div>'));
+    window.claude = { use: () => new Promise(() => {}) };
+    return;
+  }
+  firebase.initializeApp(cfg);
+  const auth = firebase.auth(), fs = firebase.firestore();
+  let rec = null, ready = null;
+
+  function overlay(html){ const o = el('<div class="fbw">' + html + '</div>'); document.body.appendChild(o); return o; }
+
+  function login(){
+    return new Promise(res => {
+      const o = overlay(`<form id="fbf"><h1>Nature Brique</h1><p>Connectez-vous pour accéder à la plateforme. Les comptes sont créés par un administrateur.</p>
+        <label>Adresse e-mail<input name="e" type="email" autocomplete="username" required></label>
+        <label>Mot de passe<input name="p" type="password" autocomplete="current-password" required></label>
+        <div class="e" id="fbe" role="alert"></div><button type="submit">Se connecter</button>
+        <button type="button" class="l" id="fbr">Mot de passe oublié ?</button></form>`);
+      const f = o.querySelector('#fbf'), er = o.querySelector('#fbe');
+      f.onsubmit = async ev => { ev.preventDefault(); er.textContent = '';
+        try { const c = await auth.signInWithEmailAndPassword(f.e.value.trim(), f.p.value); o.remove(); res(c.user); }
+        catch(e){ er.textContent = msg(e); } };
+      o.querySelector('#fbr').onclick = async () => { er.textContent = '';
+        if (!f.e.value.trim()){ er.textContent = "Saisissez d'abord votre adresse e-mail."; return; }
+        try { await auth.sendPasswordResetEmail(f.e.value.trim()); er.style.color = 'inherit'; er.textContent = 'E-mail de réinitialisation envoyé (vérifiez les courriers indésirables).'; }
+        catch(e){ er.textContent = msg(e); } };
+    });
+  }
+  function denied(text){
+    overlay(`<div class="box"><h1>Accès non autorisé</h1><p>${text}</p><button type="button" id="fbo">Se déconnecter</button></div>`)
+      .querySelector('#fbo').onclick = () => auth.signOut().then(() => location.reload());
+    return new Promise(() => {});
+  }
+  async function start(){
+    let user = await new Promise(r => { const un = auth.onAuthStateChanged(u => { un(); r(u); }); });
+    if (!user) user = await login();
+    try { const s = await fs.doc('utilisateurs/' + user.uid).get(); rec = s.exists ? s.data() : null; } catch(e){ rec = null; }
+    if (!rec) return denied("Votre compte (" + user.email + ") n'est pas enregistré dans la liste des utilisateurs. Contactez un administrateur de Nature Brique.");
+    if (rec.actif === false) return denied("Votre accès a été désactivé par un administrateur de Nature Brique.");
+    // bouton de déconnexion dans la barre latérale
+    const foot = document.getElementById('sync');
+    if (foot){ const b = document.createElement('button'); b.className = 'fbout'; b.type = 'button'; b.textContent = 'Déconnexion'; b.onclick = () => auth.signOut().then(() => location.reload()); b.style.cssText='margin:8px 6px 0;text-align:left;font-size:.76rem;color:var(--rail-muted,#ccc)'; foot.insertAdjacentElement('afterend', b); }
+    // déconnexion si le compte est retiré/ désactivé pendant la session : géré par les règles (erreurs de lecture)
+    return user;
+  }
+  const me = () => auth.currentUser;
+  const userSvc = {
+    firebase: true,
+    me: async () => ({ id: me().uid, name: rec.nom || me().email, email: me().email, isOwner: false }),
+    can: async () => rec.role !== 'lecture',
+    canEdit: async () => rec.role === 'admin',
+    search: async () => [],
+    // Création d'un compte sans déconnecter l'administrateur : application secondaire.
+    createAccount: async (email, password) => {
+      let app; try { app = firebase.app('creation'); } catch(e){ app = firebase.initializeApp(cfg, 'creation'); }
+      const a = app.auth();
+      try { const c = await a.createUserWithEmailAndPassword(email, password); return c.user.uid; }
+      finally { try { await a.signOut(); } catch(e){} }
+    },
+    resetPassword: email => auth.sendPasswordResetEmail(email),
+    errorMessage: msg
+  };
+  const dl = {
+    save: async ({ filename, data }) => {
+      const blob = data instanceof Blob ? data : new Blob([data], { type: 'application/pdf' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    }
+  };
+  window.claude = { use: async name => { ready = ready || start(); await ready; return name === 'db' ? fs : name === 'user' ? userSvc : dl; } };
+})();
+
 </script>
 <script>
 (() => {
@@ -314,16 +392,16 @@ window.OWNER_EMAIL = "franck.kidjo@naturebrique.com";
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const clone = o => JSON.parse(JSON.stringify(o));
-const VIEWS = ['tableau','devis','ordres','clients','catalogue','admin','utilisateurs','parametres'];
-const APP_URL = location.origin + location.pathname;
+const VIEWS = ['tableau','devis','ordres','livraisons','clients','catalogue','utilisateurs','parametres'];
+const APP_URL = location.origin;
 const ROLES = {admin:'Administrateur', utilisateur:'Utilisateur', lecture:'Lecture seule'}, ORD = {lecture:0, utilisateur:1, admin:2}, PARTAGE = {admin:'Éditeur', utilisateur:'Contributeur', lecture:'Lecteur'};
 const S = {
   view:'tableau', produits:[], devis:[], ordres:[], clients:[], utilisateurs:[], demandes:[], rq:{}, demSent:false, demSub:false, config:null, isAdmin:true, pedit:{}, srv:{write:true, admin:true}, me:null, usr:null, blocked:null, myRec:null, dataSub:false, uPick:null, invRec:null,
   loaded:{produits:false,devis:false,ordres:false,clients:false,utilisateurs:false,config:false}, mode:'loading', canWrite:true, dl:null,
-  draft:null, draftId:null, ofId:null, mv:null, cfgDraft:null,
+  draft:null, draftId:null, ofId:null, mv:null, cfgDraft:null, bl:null, blShow:null, fLiv:'alivrer',
   fDevis:'tous', qDevis:'', fOf:'tous', periode:6, fProd:'', vue:'graph', busy:false, agg:null
 };
-let db = null, auth = null; const FB = window.FIREBASE_CONFIG, OWNER = String(window.OWNER_EMAIL||'').toLowerCase();
+let db = null;
 
 /* ---------- outils ---------- */
 const pad = n => String(n).padStart(2,'0');
@@ -333,12 +411,10 @@ const addDays = (s, n) => { const d = new Date(s+'T12:00:00'); d.setDate(d.getDa
 const fDate = s => s && /^\d{4}-\d{2}-\d{2}/.test(s) ? s.slice(8,10)+'/'+s.slice(5,7)+'/'+s.slice(0,4) : '—';
 const fNum = n => Math.round(+n||0).toLocaleString('fr-FR');
 const fF = n => fNum(n)+' F CFA';
-const fP = n => (+n||0).toLocaleString('fr-FR',{minimumFractionDigits:0,maximumFractionDigits:2})+' F CFA';
-const r2 = n => Math.round((+n||0)*100)/100;
-const aibK = () => 1 + (+cfg().aib||0)/100;
 const fCompact = v => v>=1e6 ? (v/1e6).toLocaleString('fr-FR',{maximumFractionDigits:1})+' M' : v>=1e4 ? (v/1e3).toLocaleString('fr-FR',{maximumFractionDigits:1})+' k' : fNum(v);
 const uid = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2,6);
-const cfg = () => Object.assign({societe:'Nature Brique Nouvelle Génération',siege:'',usine:'',tel:'',email:'',emailAtelier:'',emailEnvoi:'',accesRestreint:false,tva:18,aib:1,validite:30,mentions:''}, S.config||{});
+const CGV_DEFAULT = "Article 1 – Objet\nLes présentes conditions générales de vente (ci-après « CGV ») ont pour objet de définir les droits et obligations de la société Nature Brique (ci-après « le Vendeur ») et de tout acheteur professionnel ou consommateur (ci-après « le Client ») dans le cadre de la vente de produits de maçonnerie, briques, matériaux et accessoires (ci-après « les Produits »)\nArticle 2 – Champ d’application\nLes CGV s’appliquent à toutes les ventes de Produits conclues par le Vendeur, quelles que soient les clauses pouvant figurer sur les documents du Client, et prévalent sur toute condition d’achat contraire sauf accord écrit contraire du Vendeur\nToute commande implique l’acceptation pleine et entière des présentes CGV par le Client.\nArticle 3 – Commandes\n3.1. La commande est réputée ferme et définitive dès sa validation écrite : devis accepté, bon de commande signé et validation en ligne ou tout accord écrit par le Client.\n3.2. Toute commande passée est intégralement due par le Client, sans possibilité d’annulation unilatérale, sauf accord écrit préalable du Vendeur ; en cas d’annulation acceptée, le Vendeur pourra conserver les acomptes versés à titre d’indemnité minimale.\n3.3. Le Vendeur se réserve le droit de refuser ou de suspendre toute commande d’un Client avec lequel existerait un litige de paiement.\nArticle 4 – Prix et conditions de paiement\n4.1. Les prix des Produits sont indiqués en franc CFA, hors taxes et hors frais de transport, sauf mention contraire, et sont ceux en vigueur au jour de la commande.\n4.2. Le paiement intervient selon les modalités indiquées sur le devis ou la facture : comptant, acompte, délai spécifique, etc.\n4.3. Tout retard de paiement entraîne, de plein droit et sans mise en demeure préalable, l’application d’intérêts de retard et d’une indemnité forfaitaire de recouvrement conformément à la réglementation en vigueur.\n4.4. Le non-respect d’une échéance de paiement rend immédiatement exigible l’intégralité des sommes restant dues, sans préjudice de toute autre action.\nArticle 5 – Réserve de propriété et transfert des risques\n5.1. Les Produits livrés restent la propriété du Vendeur jusqu’au paiement complet du prix en principal, intérêts et accessoires par le Client.\n5.2. Le transfert des risques (perte, vol, détérioration) sur les Produits intervient dès leur remise au Client ou à tout transporteur choisi par ce dernier.\n5.3. Tant que le montant de la facture n’est pas intégralement payé, le Vendeur pourra revendiquer la rétrocession des Produits en cas de défaut de paiement, même en cas de revente ou de transformation, dans les limites admises par la loi.\nArticle 6 – Livraison et retrait des produits\n6.1. Les délais de livraison sont donnés à titre indicatif ; leur dépassement ne peut donner lieu ni à annulation de la commande, ni à dommages-intérêts, sauf engagement écrit contraire du Vendeur.\n6.2. La livraison peut s’effectuer soit par transport organisé par le Vendeur, soit par enlèvement des Produits par le Client ou par un transporteur mandaté par lui.\n6.3. En cas d’enlèvement par le Client (ou son transporteur), les Produits sont mis à disposition sur le site désigné par le Vendeur ; le chargement peut être assisté par le Vendeur, sans que cela emporte transfert de responsabilité autre que celle prévue à l’article 7 ci-après.\nArticle 7 – Transport assuré par le client\n7.1. Lorsque le Client organise lui-même le transport des Produits (enlèvement sur site, recours à un transporteur qu’il mandate, etc.), les Produits voyagent sous son entière responsabilité dès leur remise matérielle au Client ou à son transporteur.\n7.2. À compter de cette remise, le Vendeur ne peut être tenu responsable d’aucune perte, casse, avarie, vol, retard ou incident survenu pendant le transport, le déchargement ou toute manutention des Produits, même si le Vendeur a aidé au chargement.\n7.3. Il appartient au Client de vérifier que son véhicule et/ou le matériel de transport utilisé sont adaptés, en bon état et conformes à la réglementation en vigueur, ainsi que d’assurer les Produits s’il le juge nécessaire.\nArticle 8 – Transport assuré par le vendeur\n8.1. Lorsque le transport est organisé par le Vendeur, les risques sont transférés au Client à la livraison des Produits à l’adresse convenue, signature d’un bon de livraison à l’appui.\n8.2. Le Client doit vérifier les Produits lors de la livraison et formuler toutes réserves précises, motivées et complètes sur le document de transport, puis les confirmer auprès du transporteur et du Vendeur dans les délais légaux.\n8.3. À défaut de réserves régulières, les Produits seront réputés conformes et exempts de défauts apparents.\nArticle 9 – Réception, non-conformité et garanties\n9.1. Toute réclamation relative à une non-conformité ou à un vice apparent doit être formulée par écrit dans un délai de 24h à compter de la livraison ou de l’enlèvement, avec tous justificatifs (photos, références de lots, etc.).\n9.2. En cas de non-conformité avérée imputable au Vendeur, ce dernier pourra, à son choix, remplacer les Produits concernés ou rembourser leur prix, à l’exclusion de toute autre indemnisation, notamment pour perte d’exploitation ou dommages indirects.\n9.3. Les Produits bénéficient, le cas échéant, des garanties légales applicables conformité, vices cachés dans les limites et conditions prévues par la loi.\nArticle 10 – Responsabilité\n10.1. La responsabilité du Vendeur ne peut être engagée qu’en cas de faute prouvée et est strictement limitée au montant HT de la commande concernée, hors garanties légales d’ordre public.\n10.2. Le Vendeur ne répond pas des dommages résultant d’une utilisation des Produits non conforme à leur destination, aux règles de l’art ou aux préconisations techniques fournies.\n10.3. Le Vendeur est dégagé de toute responsabilité pour les dommages survenus après la remise des Produits au Client lorsqu’il assure lui-même le transport, conformément à l’article 7.\nArticle 11 – Force majeure\nLe Vendeur ne pourra être tenu responsable de l’inexécution de tout ou partie de ses obligations en cas de force majeure au sens de la loi et de la jurisprudence (p. ex. catastrophes naturelles, grèves, pénuries, blocage des transports, etc.), les obligations étant alors suspendues pour la durée de l’événement.\nArticle 12 – Données personnelles\nLe Vendeur peut être amené à collecter des données personnelles du Client pour la gestion des commandes, de la facturation et du suivi commercial, dans le respect de la réglementation applicable en matière de protection des données.\nLe Client dispose d’un droit d’accès, de rectification et de suppression de ses données, qu’il peut exercer en contactant le Vendeur à l’adresse indiquée sur les devis ou factures.\nArticle 13 – Droit applicable et règlement des litiges\n13.1. Les présentes CGV sont soumises au droit Béninois.\n13.2. En cas de litige, les parties s’efforceront de rechercher une solution amiable avant toute action judiciaire.\n13.3. À défaut d’accord amiable, le litige sera porté devant les tribunaux compétents du ressort du siège social du Vendeur, sauf disposition légale impérative contraire";
+const cfg = () => Object.assign({cgv:CGV_DEFAULT,cgvAuto:true,societe:'Nature Brique Nouvelle Génération',siege:'',usine:'',tel:'',email:'',emailAtelier:'',emailCopie:'',envoiAuto:true,capital:'100 000 000 F CFA',rccm:'RB/COT/06 B 2311',ifu:'3201000859215',emailEnvoi:'',accesRestreint:false,tva:18,aib:1,validite:30,mentions:''}, S.config||{});
 const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
 const fMois = m => MOIS[+m.slice(5,7)-1]+' '+m.slice(2,4);
 function getPath(o, p){ return p.split('.').reduce((a,k)=> a==null?a:a[k], o); }
@@ -350,9 +426,9 @@ function nextNum(prefix, list){
 }
 function totals(d){
   const st = (d.lignes||[]).reduce((s,l)=> s + (+l.qte||0)*(+l.pu||0), 0);
-  const rem = Math.round(st*(+d.remise||0)/100), ht = st-rem, tva = d.tvaOn ? Math.round(ht*(+d.tva||0)/100) : 0;
-  const aibRate = d.aib==null || d.aib==='' ? +cfg().aib||0 : +d.aib||0, aib = d.aibOn!==false ? Math.round(ht*aibRate/100) : 0;
-  return {st, rem, ht, tva, aib, aibRate, ttc: ht+tva+aib};
+  const rem = Math.round(st*(+d.remise||0)/100), liv = d.livOn ? Math.round(+d.livPrix||0) : 0, ht = st-rem+liv, tva = d.tvaOn ? Math.round(ht*(+d.tva||0)/100) : 0;
+  const aibRate = d.aib==null || d.aib==='' ? +cfg().aib||0 : +d.aib||0, aib = d.aibOn!==false ? Math.round((ht-liv)*aibRate/100) : 0;
+  return {st, rem, liv, ht, tva, aib, aibRate, ttc: ht+tva+aib};
 }
 function ofLine(o, pid){
   let fab = 0, liv = 0;
@@ -366,14 +442,34 @@ function ofStats(o){
   const retard = st!=='livre' && o.echeance && o.echeance < today();
   return {Q,F,L,st,retard, pf: Q?F/Q:0, pl: Q?L/Q:0};
 }
+/* ---------- livraisons : chaque bon de livraison (BL) est enregistré dans l'ordre (o.livraisons) ; ses lignes sont des mouvements « liv » qui se déduisent de la commande ---------- */
+function ofReste(o){ return (o.lignes||[]).map(l => { const s = ofLine(o, l.pid), q = +l.qte||0; return {l, q, fab: s.fab, liv: s.liv, reste: Math.max(0, q - s.liv), dispo: Math.max(0, Math.min(q, s.fab) - s.liv)}; }); }
+function livEtat(o){ const s = ofStats(o); return s.Q>0 && s.L>=s.Q ? 'livree' : s.L>0 ? 'partielle' : 'alivrer'; }
+const LST = {alivrer:['Non livrée','','o'], partielle:['Livrée en partie','warn','h'], livree:['Livrée en totalité','good','f']};
+function allBL(){
+  const out = [];
+  for (const o of S.ordres){
+    const mv = (o.mouvements||[]).filter(m => m.type==='liv');
+    for (const b of o.livraisons||[]){ const ls = mv.filter(m => m.blId===b.id); out.push({...b, o, lignes: ls, qte: ls.reduce((a,m)=> a+(+m.qte||0), 0)}); }
+    for (const m of mv) if (!m.blId || !(o.livraisons||[]).some(b => b.id===m.blId)) out.push({id: 'mv:'+m.id, numero: '', date: m.date, note: m.note, o, lignes: [m], qte: +m.qte||0, ancien: true});
+  }
+  return out.sort((a,b) => String(b.date||'').localeCompare(String(a.date||'')) || String(b.numero||'').localeCompare(String(a.numero||'')));
+}
+// Le bon de livraison tel qu'il est imprimé : cumul livré et reste calculés à la date du bon (bons précédents inclus)
+function blDoc(o, b){
+  const mv = (o.mouvements||[]).filter(m => m.type==='liv'), mine = mv.filter(m => m.blId===b.id);
+  const avant = m => m.blId!==b.id && (String(m.date) < String(b.date) || (String(m.date)===String(b.date) && String(m.creeLe||'') < String(b.creeLe||'')));
+  const lignes = (o.lignes||[]).map(l => { const q = +l.qte||0, ici = mine.filter(m => m.pid===l.pid).reduce((a,m)=>a+(+m.qte||0),0), prec = mv.filter(m => m.pid===l.pid && avant(m)).reduce((a,m)=>a+(+m.qte||0),0);
+    return {ref: l.ref, designation: l.designation, unite: l.unite, cmd: q, prec, ici, cumul: prec+ici, reste: Math.max(0, q-prec-ici)}; }).filter(x => x.ici > 0);
+  const resteTot = (o.lignes||[]).reduce((a,l) => { const q = +l.qte||0, cum = mv.filter(m => m.pid===l.pid && (m.blId===b.id || avant(m))).reduce((s,m)=>s+(+m.qte||0),0); return a + Math.max(0, q-cum); }, 0);
+  return {...b, ordre: o, client: o.client||{}, lignes, totale: resteTot===0, resteTot};
+}
 const DST = {brouillon:['Brouillon','','o'], valide:['Validé','acc','h'], confirme:['Confirmé','good','f'], refuse:['Refusé','crit','x']};
 const OST = {planifie:['À fabriquer','','o'], encours:['En fabrication','warn','h'], pret:['Fabriqué','acc','q'], livre:['Livré','good','f']};
 const pill = (map, k) => { const s = map[k]||map[Object.keys(map)[0]]; return `<span class="pill ${s[1]}">${s[2]==='x' ? '<span aria-hidden="true">✕</span>' : `<i class="st ${s[2]}" aria-hidden="true"></i>`}${s[0]}</span>`; };
 function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(()=>t.classList.remove('show'), 3800); }
 function errMsg(e){
-  const c = e && e.code;
-  if (c==='permission-denied') return "Modification refusée : cette action est réservée à un administrateur, ou votre accès est en lecture seule.";
-  if (c==='unavailable') return "Connexion à la base impossible. Vérifiez Internet, puis réessayez.";
+  const c = String((e && e.code) || '').replace('permission-denied','invalid_argument').replace('resource-exhausted','resource_exhausted');
   if (c==='invalid_argument') return "Modification refusée : cette action est réservée à un administrateur, ou votre accès est en lecture seule.";
   if (c==='quota_exceeded') return "Espace de stockage plein : supprimez d'anciens devis ou ordres, puis réessayez.";
   if (c==='resource_exhausted') return "Trop d'opérations à la fois. Patientez quelques secondes, puis réessayez.";
@@ -422,66 +518,34 @@ function subscribeData(){
   listen('devis', db.collection('devis').orderBy('creeLe','desc').limit(800), byDate);
   listen('ordres', db.collection('ordres').orderBy('creeLe','desc').limit(800), byDate);
 }
-const NOM_PROP = 'Franck Victor KIDJO';
-function dlSave({filename, data}){ const u = URL.createObjectURL(new Blob([data], {type:'application/pdf'})), a = document.createElement('a'); a.href = u; a.download = filename; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(u); a.remove(); }, 1500); }
-function showLogin(on){ $('#login').hidden = !on; if (on){ const m = $('#lg-mail'); if (m && !m.value) m.focus(); } }
-function authMsg(e){
-  const c = e && e.code || '';
-  if (/invalid-credential|wrong-password|user-not-found|invalid-login/.test(c)) return "E-mail ou mot de passe incorrect.";
-  if (/invalid-email/.test(c)) return "Adresse e-mail invalide.";
-  if (/too-many-requests/.test(c)) return "Trop de tentatives. Patientez quelques minutes ou réinitialisez le mot de passe.";
-  if (/network-request-failed/.test(c)) return "Pas de connexion Internet.";
-  if (/email-already-in-use/.test(c)) return "Un compte existe déjà avec cette adresse dans Firebase.";
-  if (/weak-password/.test(c)) return "Mot de passe trop faible : 8 caractères minimum.";
-  if (/unauthorized-domain/.test(c)) return "Ce site n'est pas autorisé dans Firebase : ajoutez son domaine dans Authentication > Paramètres > Domaines autorisés.";
-  if (/operation-not-allowed/.test(c)) return "La connexion par e-mail n'est pas activée dans Firebase (Authentication > Méthode de connexion).";
-  return "Opération impossible pour le moment ("+(c||'erreur')+").";
-}
 async function init(){
-  S.dl = {save: async o => dlSave(o)};
-  if (!window.jspdf) document.body.classList.add('nopdf');
-  if (!window.firebase || !FB){ S.mode = 'memoire'; S.me = {isOwner:true}; S.loaded = {produits:true,devis:true,ordres:true,clients:true,utilisateurs:true,config:true}; render(); return; }
-  firebase.initializeApp(FB); auth = firebase.auth(); db = firebase.firestore(); S.mode = 'db';
-  $('#lg-form').addEventListener('submit', async e => {
-    e.preventDefault(); const err = $('#lg-err'), go = $('#lg-go'); err.hidden = true; go.disabled = true;
-    try { await auth.signInWithEmailAndPassword($('#lg-mail').value.trim(), $('#lg-pwd').value); $('#lg-pwd').value = ''; }
-    catch(x){ err.textContent = authMsg(x); err.hidden = false; } finally { go.disabled = false; }
-  });
-  $('#lg-forgot').addEventListener('click', async () => {
-    const m = $('#lg-mail').value.trim(), err = $('#lg-err');
-    if (!m){ err.textContent = "Saisissez d'abord votre adresse e-mail."; err.hidden = false; return; }
-    try { await auth.sendPasswordResetEmail(m); err.textContent = "Si un compte existe pour "+m+", un e-mail de réinitialisation vient d'être envoyé."; err.hidden = false; }
-    catch(x){ err.textContent = authMsg(x); err.hidden = false; }
-  });
-  auth.onAuthStateChanged(async u => {
-    if (!u){ S.me = null; showLogin(true); $('#main').innerHTML = ''; $('#nav').innerHTML = ''; return; }
-    showLogin(false);
-    S.me = {id: u.uid, name: u.displayName || u.email, email: u.email, isOwner: String(u.email||'').toLowerCase() === OWNER};
-    let rec = null;
-    try { const d = await db.collection('utilisateurs').doc(u.uid).get(); rec = d.exists ? {...d.data(), id: d.id} : null; } catch(e){ console.error(e); }
-    if (!rec && S.me.isOwner){
-      rec = {nom: NOM_PROP, email: u.email, uid: u.uid, role: 'admin', actif: true, creeLe: new Date().toISOString(), majLe: new Date().toISOString()};
-      try { await db.collection('utilisateurs').doc(u.uid).set(rec); } catch(e){ console.error(e); toast("Votre fiche administrateur n'a pas pu être créée : vérifiez les règles Firestore."); }
-      rec.id = u.uid;
-    }
-    S.myRec0 = rec;
-    if (!rec || rec.actif===false){ S.loaded.utilisateurs = true; S.loaded.config = true; render(); return; }
-    subscribeCore(); render();
-  });
+  let user = null;
+  try { if (window.claude && window.claude.use){ [db, user, S.dl] = await Promise.all([claude.use('db'), claude.use('user'), claude.use('downloads')]); } } catch(e){ db = null; }
+  S.usr = user;
+  if (!S.dl || !window.jspdf) document.body.classList.add('nopdf');
+  try { S.me = user ? await user.me() : null; } catch(e){ S.me = null; }
+  try { const w = user ? await user.can('data.write') : null; S.srv.write = w !== false; } catch(e){}
+  try { S.srv.admin = db ? S.srv.write && !!(user && await user.canEdit()) : true; } catch(e){ S.srv.admin = false; }
+  if (db){ S.mode = 'db'; subscribeCore(); }
+  else { S.mode = 'memoire'; S.me = {isOwner:true}; S.loaded = {produits:true,devis:true,ordres:true,clients:true,utilisateurs:true,config:true}; }
+  render();
 }
-/* Rôle effectif : celui de la fiche Utilisateurs ; le propriétaire est toujours administrateur. */
+/* Rôle effectif : le plus restrictif entre le niveau donné dans le menu Partager et le rôle enregistré dans l'onglet Utilisateurs. */
 function evalAccess(){
-  const me = S.me || {}, rec = S.utilisateurs.find(u => me.id && (u.uid===me.id || u.id===me.id)) || S.myRec0 || null;
-  let role = 'lecture', blocked = null;
-  if (S.mode!=='db' || me.isOwner) role = 'admin';
-  else if (!rec) blocked = 'unknown';
-  else if (rec.actif===false) blocked = 'off';
-  else role = ORD[rec.role]!=null ? rec.role : 'lecture';
+  const me = S.me || {}, owner = !!me.isOwner;
+  const srvRole = !S.srv.write ? 'lecture' : S.srv.admin ? 'admin' : 'utilisateur';
+  const rec = S.utilisateurs.find(u => me.id && u.uid===me.id) || null;
+  let role = srvRole, blocked = null;
+  if (S.mode==='db' && !owner){
+    if (rec && rec.actif===false) blocked = 'off';
+    else if (!rec && cfg().accesRestreint) blocked = 'unknown';
+    else if (rec && ORD[rec.role] < ORD[srvRole]) role = rec.role;
+  }
   S.myRec = rec; S.blocked = blocked; S.canWrite = role!=='lecture'; S.isAdmin = role==='admin';
   document.body.classList.toggle('ro', !S.canWrite); document.body.classList.toggle('noadm', !S.isAdmin);
   const sync = $('#sync');
-  if (S.mode==='db'){ sync.className = 'rail-foot on'; sync.lastElementChild.innerHTML = esc(me.email||'')+'<br>'+(blocked ? 'Accès non autorisé.' : 'Accès : '+({admin:'administrateur',utilisateur:'utilisateur',lecture:'lecture seule'})[role]+'.')+'<br><button class="lo" type="button" data-act="logout">Se déconnecter</button>'; }
-  else { sync.className = 'rail-foot off'; sync.lastElementChild.textContent = 'Mode hors ligne : données non enregistrées.'; }
+  if (S.mode==='db'){ sync.className = 'rail-foot on'; sync.lastElementChild.textContent = blocked ? 'Accès non autorisé.' : 'Accès : '+({admin:'administrateur',utilisateur:'utilisateur',lecture:'lecture seule'})[role]+'. Données enregistrées en ligne.'; }
+  else { sync.className = 'rail-foot off'; sync.lastElementChild.textContent = 'Données non enregistrées (connexion impossible)'; }
 }
 const ready = () => Object.values(S.loaded).every(Boolean);
 
@@ -490,34 +554,34 @@ let raf = 0;
 function scheduleRender(){ if (raf) return; raf = requestAnimationFrame(() => { raf = 0; render(); }); }
 function render(){
   const a = document.activeElement, main = $('#main');
-  if (S.mode==='db' && !S.me) return;
   if (S.loaded.utilisateurs && S.loaded.config) evalAccess();
   if (db && S.loaded.utilisateurs && S.loaded.config && !S.blocked) subscribeData();
+  
   if (S.blocked){
     $('#nav').innerHTML = '';
     const nom = S.me && S.me.name ? ' ('+esc(S.me.name)+')' : '';
-    const form = `<p class="hint">Demandez à un administrateur de Nature Brique de créer ou de réactiver votre compte.</p><button class="btn" type="button" data-act="logout">Se déconnecter</button>`;
+    const form = S.demSent ? `<p><b>Demande envoyée.</b> Un administrateur doit l'approuver. Rechargez cette page ensuite.</p>`
+      : S.me && S.me.id && S.srv.write ? `<label class="f" style="width:min(340px,100%);text-align:left">Votre nom<input class="in" id="r-nom" value="${esc(S.me.name||'')}" autocomplete="name"></label><button class="btn primary" type="button" data-act="acces-demander">Demander l'accès</button>`
+      : `<p class="hint">Contactez un administrateur de Nature Brique pour qu'il vous donne accès.</p>`;
     main.innerHTML = S.blocked==='off'
-      ? `<header class="vh"><h1>Accès désactivé</h1></header><div class="empty"><p>Votre accès à la plateforme${nom} a été désactivé par un administrateur de Nature Brique.</p><button class="btn" type="button" data-act="logout">Se déconnecter</button></div>`
-      : `<header class="vh"><h1>Accès non autorisé</h1></header><div class="empty"><p>Votre compte${nom} n'est pas dans la liste des utilisateurs de la plateforme.</p>${form}</div>`;
+      ? `<header class="vh"><h1>Accès désactivé</h1></header><div class="empty"><p>Votre accès à la plateforme${nom} a été désactivé par un administrateur de Nature Brique.</p></div>`
+      : `<header class="vh"><h1>Accès non autorisé</h1></header><div class="empty"><p>Votre compte${nom} n'est pas dans la liste des utilisateurs de la plateforme.</p><p>Envoyez une demande : un administrateur de Nature Brique l'approuvera et vous donnera un rôle.</p>${form}</div>`;
     return;
   }
-  if ((S.view==='utilisateurs' || S.view==='admin') && S.loaded.utilisateurs && !S.isAdmin) S.view = 'tableau';
+  if (S.view==='utilisateurs' && S.loaded.utilisateurs && !S.isAdmin) S.view = 'tableau';
   const fid = a && a.id && main.contains(a) ? a.id : null; let ss, se; try { ss = a.selectionStart; se = a.selectionEnd; } catch(e){}
   const open = S.ordres.filter(o => ofStats(o).st!=='livre').length, att = S.devis.filter(d => d.statut==='brouillon'||d.statut==='valide').length;
-  const nReq = pendingReqs().length;
-  const items = [['tableau','Tableau de bord',''],['devis','Devis',att||''],['ordres','Ordres de fabrication',open||''],['clients','Clients',S.clients.length||''],...(S.isAdmin ? [] : [['catalogue','Produits et prix',S.produits.length||''],['parametres','Paramètres','']])];
-  const adm = S.isAdmin ? [['admin','Espace administrateur',nReq||''],['utilisateurs','Utilisateurs',S.utilisateurs.length||''],['catalogue','Produits et prix',S.produits.length||''],['parametres','Paramètres','']] : [];
-  const nb = ([v,l,c]) => `<button type="button" data-act="nav" data-v="${v}" ${S.view===v?'aria-current="page"':''}><span>${l}</span>${c!==''?`<span class="count">${c}</span>`:''}</button>`;
-  $('#nav').innerHTML = items.map(nb).join('') + (adm.length ? `<div class="nav-sec" aria-hidden="true">Administration</div>` + adm.map(nb).join('') : '');
+  const items = [['tableau','Tableau de bord',''],['devis','Devis',att||''],['ordres','Ordres de fabrication',open||''],['livraisons','Livraisons',S.ordres.filter(o => livEtat(o)!=='livree').length||''],['clients','Clients',S.clients.length||''],['catalogue','Produits et prix',S.produits.length||''],...(S.isAdmin ? [['utilisateurs','Utilisateurs',S.utilisateurs.length||'']] : []),['parametres','Paramètres','']];
+  $('#nav').innerHTML = items.map(([v,l,c]) => `<button type="button" data-act="nav" data-v="${v}" ${S.view===v?'aria-current="page"':''}><span>${l}</span>${c!==''?`<span class="count">${c}</span>`:''}</button>`).join('');
   main.innerHTML = !(ready() || (!db && S.loaded.config)) ? `<header class="vh"><h1>Chargement des données…</h1></header><div class="empty"><p>Les devis, les ordres de fabrication et le catalogue apparaissent ici dès que la base répond.</p></div>` : banners() + V[S.view]();
   if (fid){ const n = document.getElementById(fid); if (n){ n.focus({preventScroll:true}); try { if (ss!=null) n.setSelectionRange(ss,se); } catch(e){} } }
   if (ready() && S.view==='tableau' && S.vue==='graph' && S.agg) drawMois();
 }
-function go(v, keep){ S.view = v; if (!keep){ S.draft = null; S.draftId = null; S.ofId = null; S.cfgDraft = null; } try { history.replaceState(null,'','#'+v); } catch(e){} render(); window.scrollTo(0,0); }
+function go(v, keep){ S.view = v; if (!keep){ S.draft = null; S.draftId = null; S.ofId = null; S.cfgDraft = null; S.bl = null; S.blShow = null; } try { history.replaceState(null,'','#'+v); } catch(e){} render(); window.scrollTo(0,0); }
 function banners(){
   let h = '';
   if (!S.canWrite) h += `<div class="banner"><span>Vous consultez cette plateforme en lecture seule. Demandez à un administrateur de modifier votre rôle pour créer des devis ou saisir la fabrication.</span></div>`;
+  if (S.mode==='db' && S.canWrite && S.me && S.me.id && !S.me.isOwner && !S.myRec && !S.demSent) h += `<div class="banner info"><span>Votre compte n'est pas encore rattaché à la liste des utilisateurs. Envoyez votre demande à un administrateur pour recevoir votre rôle.</span><button class="btn sm" type="button" data-act="acces-demander">Envoyer ma demande</button></div>`;
   const ex = [...S.produits, ...S.devis, ...S.ordres].some(d => d.exemple);
   if (ex && S.isAdmin && S.view!=='parametres') h += `<div class="banner info"><span>Des données d'exemple sont chargées (produits, prix, devis, ordres). Remplacez les prix par vos tarifs, ou supprimez les exemples.</span><button class="btn sm" type="button" data-act="nav" data-v="parametres">Gérer les exemples</button></div>`;
   return h;
@@ -623,16 +687,19 @@ function drawMois(){
 }
 
 /* ---------- devis ---------- */
+const GRILLES = {petits:'Petits projets', gros:'Gros projets'};
+const hasGros = p => p && p.prixGros!=='' && p.prixGros!=null && +p.prixGros>=0;
+const prixOf = (p, g) => g==='gros' && hasGros(p) ? +p.prixGros : (+p.prix||0);
 function blankLine(){ return {pid:'', ref:'', designation:'', unite:'pièce', qte:0, pu:0}; }
 function newDevis(){
   const c = cfg();
-  S.draft = {numero: nextNum('DEV', S.devis), date: today(), validite: addDays(today(), +c.validite||30), client:{id:'',nom:'',tel:'',email:'',adresse:'',ifu:''}, lignes:[blankLine()], remise:0, tvaOn:true, tva:+c.tva||0, aibOn:true, aib:+c.aib||0, notes:'', statut:'brouillon'};
+  S.draft = {numero: nextNum('DEV', S.devis), date: today(), validite: addDays(today(), +c.validite||30), client:{id:'',nom:'',tel:'',email:'',adresse:'',ifu:''}, lignes:[blankLine()], grille:'petits', remise:0, tvaOn:true, tva:+c.tva||0, aibOn:true, aib:+c.aib||0, notes:'', statut:'brouillon'};
   S.draftId = null; go('devis', true);
 }
-function openDevis(id){ const d = S.devis.find(x => x.id===id); if (!d) return; S.draft = clone(d); delete S.draft.id; S.draft.client = Object.assign({id:'',nom:'',tel:'',email:'',adresse:'',ifu:''}, S.draft.client); S.draft.lignes = S.draft.lignes||[]; if (S.draft.aib==null) S.draft.aib = +cfg().aib||0; if (S.draft.aibOn==null) S.draft.aibOn = true; S.draftId = id; go('devis', true); }
+function openDevis(id){ const d = S.devis.find(x => x.id===id); if (!d) return; S.draft = clone(d); delete S.draft.id; S.draft.client = Object.assign({id:'',nom:'',tel:'',email:'',adresse:'',ifu:''}, S.draft.client); S.draft.lignes = S.draft.lignes||[]; if (!S.draft.grille) S.draft.grille = 'petits'; if (S.draft.aib==null) S.draft.aib = +cfg().aib||0; if (S.draft.aibOn==null) S.draft.aibOn = true; S.draftId = id; go('devis', true); }
 V.devis = () => {
   if (S.draft) return devisEdit();
-  const head = `<header class="vh"><div><h1>Devis</h1><p class="sub">Du brouillon à la commande confirmée</p></div><button class="btn primary" type="button" data-w data-act="new-devis">Nouveau devis</button></header>`;
+  const head = `<header class="vh"><div><h1>Devis</h1><p class="sub">Du brouillon à la commande confirmée</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" data-act="devis-export" title="Fichier à déposer dans Nextcloud > Commercial_Devis > Export ERP">Exporter pour la relance</button><button class="btn primary" type="button" data-w data-act="new-devis">Nouveau devis</button></div></header>`;
   if (!S.devis.length) return head + `<div class="empty"><strong>Aucun devis</strong><p>Créez un premier devis : choisissez les produits du catalogue, les quantités, puis validez-le. Une fois la commande confirmée, l'ordre de fabrication est émis automatiquement.</p><button class="btn primary" type="button" data-w data-act="new-devis">Créer un devis</button></div>`;
   const cnt = k => S.devis.filter(d => k==='tous' || d.statut===k).length;
   const chips = [['tous','Tous'],['brouillon','Brouillons'],['valide','Validés'],['confirme','Confirmés'],['refuse','Refusés']];
@@ -652,7 +719,7 @@ function devisEdit(){
     <input class="in" id="l-d-${i}" data-bind="draft:lignes.${i}.designation" value="${esc(l.designation)}" placeholder="Désignation" ${dis} aria-label="Désignation"></div></td>
     <td style="width:92px"><input class="in r" id="l-q-${i}" type="number" min="0" step="1" inputmode="numeric" data-bind="draft:lignes.${i}.qte" value="${+l.qte||''}" ${dis} aria-label="Quantité"></td>
     <td style="width:74px"><input class="in" id="l-u-${i}" data-bind="draft:lignes.${i}.unite" value="${esc(l.unite)}" ${dis} aria-label="Unité"></td>
-    <td style="width:98px"><input class="in r" id="l-pu-${i}" type="number" min="0" step="0.01" inputmode="decimal" data-bind="draft:lignes.${i}.pu" value="${+l.pu||''}" ${dis} aria-label="Prix unitaire hors taxes"></td>
+    <td style="width:98px"><input class="in r" id="l-pu-${i}" type="number" min="0" step="1" inputmode="numeric" data-bind="draft:lignes.${i}.pu" value="${+l.pu||''}" ${dis} aria-label="Prix unitaire hors taxes"></td>
     <td class="r" id="lt-${i}" style="min-width:86px">${fNum((+l.qte||0)*(+l.pu||0))}</td>
     <td>${ed?`<button class="btn sm ghost" type="button" data-act="line-del" data-i="${i}" aria-label="Supprimer la ligne ${i+1}">✕</button>`:''}</td></tr>`;
   }).join('');
@@ -668,7 +735,7 @@ function devisEdit(){
     refuse: `<p><b>Devis refusé par le client.</b> Vous pouvez le rouvrir en brouillon ou le dupliquer.</p>`
   }[d.statut];
   if (d.statut==='refuse') act.push(`<button class="btn" type="button" data-w data-act="devis-statut" data-val="brouillon">Rouvrir en brouillon</button>`);
-  if (saved) act.push(`<button class="btn" type="button" data-act="mail" data-kind="devis">Envoyer par e-mail</button>`, `<button class="btn" type="button" data-pdf data-act="pdf" data-kind="devis">Télécharger le PDF</button>`, `<button class="btn" type="button" data-w data-act="devis-dup">Dupliquer</button>`);
+  if (saved) act.push(`<button class="btn" type="button" data-act="mail" data-kind="devis">Envoyer par e-mail</button>`, `<button class="btn primary" type="button" data-pdf data-act="print" data-kind="devis">Imprimer</button>`, `<button class="btn" type="button" data-pdf data-act="pdf" data-kind="devis">Télécharger le PDF</button>`, `<button class="btn" type="button" data-w data-act="devis-dup">Dupliquer</button>`);
   if (saved && d.statut!=='confirme') act.push(`<button class="btn danger" type="button" data-w data-act="devis-del" data-confirm="Confirmer la suppression">Supprimer</button>`);
   return `<header class="vh"><div><button class="crumb" type="button" data-act="nav" data-v="devis">← Tous les devis</button><h1>Devis <span class="mono" style="font-size:.8em">${esc(d.numero)}</span></h1><p class="sub">${pill(DST,d.statut)}</p></div></header>
   <section class="next">${steps}${next}<p class="err" id="d-err" hidden></p></section>
@@ -680,21 +747,27 @@ function devisEdit(){
     <section class="card"><div class="card-h"><h2>Produits</h2>${ed?`<button class="btn sm" type="button" data-act="line-add">Ajouter une ligne</button>`:''}</div>
       ${!prods.length && ed ? `<p class="hint">Le catalogue est vide. Ajoutez vos produits et vos prix dans « Produits et prix », ou saisissez des lignes libres.</p>`:''}
       <div class="tw"><table class="lines" style="min-width:590px"><thead><tr><th>Produit et désignation</th><th class="r">Quantité</th><th>Unité</th><th class="r">Prix unit. HT</th><th class="r">Total HT</th><th></th></tr></thead><tbody>${lines || `<tr><td colspan="6" class="hint">Aucune ligne.</td></tr>`}</tbody></table></div>
+      ${(()=>{ const g = d.grille||'petits'; const sans = g==='gros' ? d.lignes.map(l => S.produits.find(x => x.id===l.pid)).filter(p => p && !hasGros(p)).map(p => p.ref||p.nom) : []; return `<p class="hint">Prix de la grille <b>${GRILLES[g]}</b>${sans.length ? ' — pas de prix « gros projets » pour '+esc(sans.join(', '))+' : prix petits projets utilisé' : ''}. Vous pouvez encore modifier un prix à la main sur une ligne.</p>`; })()}
     </section>
     <section class="card"><h2>Conditions</h2><div class="grid2">
+      <label class="f">Grille de prix (interne, non imprimée)<select class="in" id="d-grille" data-on="grille" ${dis}>${Object.entries(GRILLES).map(([k,v]) => `<option value="${k}" ${(d.grille||'petits')===k?'selected':''}>${v}</option>`).join('')}</select></label>
       <label class="f">Date du devis<input class="in" id="d-date" type="date" data-bind="draft:date" value="${esc(d.date)}" ${dis}></label>
       <label class="f">Valable jusqu'au<input class="in" id="d-val" type="date" data-bind="draft:validite" value="${esc(d.validite)}" ${dis}></label>
       <label class="f">Remise (%)<input class="in r" id="d-rem" type="number" min="0" max="100" step="0.5" data-bind="draft:remise" value="${+d.remise||0}" ${dis}></label>
-      <label class="f">AIB (%), sur le hors taxe<input class="in r" id="d-aib" type="number" min="0" max="100" step="0.5" data-bind="draft:aib" value="${+d.aib||0}" ${dis}></label>
+      <label class="f">AIB (%), sur le hors taxe hors livraison<input class="in r" id="d-aib" type="number" min="0" max="100" step="0.5" data-bind="draft:aib" value="${+d.aib||0}" ${dis}></label>
       <label class="f">TVA (%), sur le hors taxe<input class="in r" id="d-tva" type="number" min="0" max="100" step="0.5" data-bind="draft:tva" value="${+d.tva||0}" ${dis}></label>
     </div>
     <label class="check"><input type="checkbox" id="d-aibon" data-bind="draft:aibOn" ${d.aibOn!==false?'checked':''} ${dis}>Appliquer l'AIB à ce devis</label>
     <label class="check"><input type="checkbox" id="d-tvaon" data-bind="draft:tvaOn" ${d.tvaOn?'checked':''} ${dis}>Appliquer la TVA à ce devis</label>
+    <label class="check"><input type="checkbox" id="d-livon" data-bind="draft:livOn" data-re="1" ${d.livOn?'checked':''} ${dis}>Ajouter la livraison à ce devis</label>
+    ${d.livOn?`<div class="grid2"><label class="f">Prix de la livraison HT (F CFA)<input class="in r" id="d-livprix" type="number" min="0" step="500" inputmode="numeric" data-bind="draft:livPrix" value="${d.livPrix===''||d.livPrix==null?'':+d.livPrix}" placeholder="ex. 75000" ${dis}></label>
+      <label class="f">Lieu de livraison<input class="in" id="d-livlieu" data-bind="draft:livLieu" value="${esc(d.livLieu||'')}" placeholder="ex. Abomey-Calavi, chantier du client" ${dis}></label></div>`:''}
     <label class="f">Notes et conditions (livraison, paiement…)<textarea class="in" id="d-notes" data-bind="draft:notes" ${dis}>${esc(d.notes)}</textarea></label></section>
   </div>
   <aside class="card totals"><h2>Total</h2><dl>
     <dt>Sous-total HT</dt><dd id="t-st">${fF(t.st)}</dd>
     <dt>Remise</dt><dd id="t-rem">− ${fF(t.rem)}</dd>
+    ${d.livOn?`<dt>Livraison</dt><dd id="t-liv">${fF(t.liv)}</dd>`:''}
     <dt>Total HT</dt><dd id="t-ht">${fF(t.ht)}</dd>
     <dt id="t-aib-l">AIB ${d.aibOn!==false ? t.aibRate+' %' : ''}</dt><dd id="t-aib">${fF(t.aib)}</dd>
     <dt id="t-tva-l">TVA ${d.tvaOn ? (+d.tva||0)+' %' : ''}</dt><dd id="t-tva">${fF(t.tva)}</dd>
@@ -706,7 +779,7 @@ function refreshTotals(){
   const d = S.draft; if (!d) return; const t = totals(d);
   d.lignes.forEach((l,i) => { const c = $('#lt-'+i); if (c) c.textContent = fNum((+l.qte||0)*(+l.pu||0)); });
   const set = (id, v) => { const n = $('#'+id); if (n) n.textContent = v; };
-  set('t-st', fF(t.st)); set('t-rem', '− '+fF(t.rem)); set('t-ht', fF(t.ht)); set('t-tva', fF(t.tva)); set('t-aib', fF(t.aib)); set('t-ttc', fF(t.ttc));
+  set('t-st', fF(t.st)); set('t-rem', '− '+fF(t.rem)); set('t-liv', fF(t.liv)); set('t-ht', fF(t.ht)); set('t-tva', fF(t.tva)); set('t-aib', fF(t.aib)); set('t-ttc', fF(t.ttc));
   set('t-aib-l', 'AIB '+(d.aibOn!==false ? t.aibRate+' %' : '')); set('t-tva-l', 'TVA '+(d.tvaOn ? (+d.tva||0)+' %' : ''));
 }
 function devisError(msg){ const e = $('#d-err'); if (e){ e.textContent = msg; e.hidden = false; e.scrollIntoView({block:'center'}); } toast(msg); }
@@ -739,7 +812,7 @@ function ofCard(o){
 }
 V.ordres = () => {
   if (S.ofId){ const o = S.ordres.find(x => x.id===S.ofId); if (o) return ofDetail(o); S.ofId = null; }
-  const head = `<header class="vh"><div><h1>Ordres de fabrication</h1><p class="sub">Émis à la confirmation d'un devis, suivis jusqu'à la livraison</p></div></header>`;
+  const head = `<header class="vh"><div><h1>Ordres de fabrication</h1><p class="sub">Émis à la confirmation d'un devis, suivis jusqu'à la livraison</p></div><button class="btn" type="button" data-act="of-export" title="Télécharge les commandes et livraisons ; le suivi de production Excel les reprend automatiquement chaque matin">Exporter les commandes</button></header>`;
   if (!S.ordres.length) return head + `<div class="empty"><strong>Aucun ordre de fabrication</strong><p>Un ordre apparaît ici dès qu'un devis validé est confirmé par le client. Vous pourrez alors l'envoyer à l'usine par e-mail et saisir les quantités fabriquées et livrées.</p><button class="btn" type="button" data-act="nav" data-v="devis">Voir les devis</button></div>`;
   const st = S.ordres.map(o => [o, ofStats(o).st]), cnt = k => st.filter(([,s]) => k==='tous' || s===k).length;
   const chips = [['tous','Tous'],['planifie','À fabriquer'],['encours','En fabrication'],['pret','Fabriqués'],['livre','Livrés']];
@@ -750,109 +823,139 @@ V.ordres = () => {
 function ofDetail(o){
   const s = ofStats(o), mv = S.mv || (S.mv = {type:'fab', date:today(), pid:(o.lignes[0]||{}).pid||'', qte:'', note:''});
   const names = new Map(o.lignes.map(l => [l.pid, l.designation]));
-  const rows = o.lignes.map(l => { const x = ofLine(o,l.pid), q = +l.qte||0; return `<tr><td>${l.ref?`<span class="mono">${esc(l.ref)}</span><br>`:''}${esc(l.designation)}</td><td class="r">${fNum(q)} <span class="hint">${esc(l.unite||'')}</span></td><td class="r">${fNum(x.fab)}</td><td class="r">${fNum(x.liv)}</td><td class="r">${fNum(Math.max(0,q-x.fab))}</td><td style="min-width:120px"><span class="meter"><span class="bar"><i style="width:${q?Math.min(100,Math.round(100*x.fab/q)):0}%;background:var(--s2)"></i></span><span class="bar"><i style="width:${q?Math.min(100,Math.round(100*x.liv/q)):0}%;background:var(--s3)"></i></span></span></td></tr>`; }).join('');
-  const jr = [...(o.mouvements||[])].sort((a,b) => String(b.date).localeCompare(String(a.date))).map(m => `<div class="jr"><span class="pill ${m.type==='liv'?'good':'warn'}">${m.type==='liv'?'Livraison':'Fabrication'}</span><span><span class="num">${fDate(m.date)}</span> · ${esc(names.get(m.pid)||'Produit')}${m.note?`<br><span class="note">${esc(m.note)}</span>`:''}</span><b class="num">${fNum(m.qte)}</b><button class="btn sm ghost danger" type="button" data-w data-act="mv-del" data-id="${esc(m.id)}" data-confirm="Supprimer ?" aria-label="Supprimer ce mouvement">✕</button></div>`).join('');
+  const rows = o.lignes.map(l => { const x = ofLine(o,l.pid), q = +l.qte||0; return `<tr><td>${l.ref?`<span class="mono">${esc(l.ref)}</span><br>`:''}${esc(l.designation)}</td><td class="r">${fNum(q)} <span class="hint">${esc(l.unite||'')}</span></td><td class="r">${fNum(x.fab)}</td><td class="r">${fNum(x.liv)}</td><td class="r">${fNum(Math.max(0,q-x.fab))}</td><td class="r">${fNum(Math.max(0,q-x.liv))}</td><td style="min-width:120px"><span class="meter"><span class="bar"><i style="width:${q?Math.min(100,Math.round(100*x.fab/q)):0}%;background:var(--s2)"></i></span><span class="bar"><i style="width:${q?Math.min(100,Math.round(100*x.liv/q)):0}%;background:var(--s3)"></i></span></span></td></tr>`; }).join('');
+  const blNum = new Map((o.livraisons||[]).map(b => [b.id, b.numero]));
+  const jr = [...(o.mouvements||[])].sort((a,b) => String(b.date).localeCompare(String(a.date))).map(m => `<div class="jr"><span class="pill ${m.type==='liv'?'good':'warn'}">${m.type==='liv'?(blNum.get(m.blId)||'Livraison'):'Fabrication'}</span><span><span class="num">${fDate(m.date)}</span> · ${esc(names.get(m.pid)||'Produit')}${m.note?`<br><span class="note">${esc(m.note)}</span>`:''}</span><b class="num">${fNum(m.qte)}</b><button class="btn sm ghost danger" type="button" data-w data-act="mv-del" data-id="${esc(m.id)}" data-confirm="Supprimer ?" aria-label="Supprimer ce mouvement">✕</button></div>`).join('');
   return `<header class="vh"><div><button class="crumb" type="button" data-act="nav" data-v="ordres">← Tous les ordres</button><h1>Ordre <span class="mono" style="font-size:.8em">${esc(o.numero)}</span></h1><p class="sub">${pill(OST,s.st)} ${s.retard?'<span class="pill crit"><span aria-hidden="true">▲</span>En retard</span>':''}${o.priorite==='urgente'?' <span class="pill warn">Urgent</span>':''}</p></div>
-    <div class="row"><button class="btn primary" type="button" data-act="mail" data-kind="of">Envoyer par e-mail</button><button class="btn" type="button" data-pdf data-act="pdf" data-kind="of">Télécharger le PDF</button><button class="btn" type="button" data-w data-act="of-edit">Modifier</button><button class="btn danger" type="button" data-w data-act="of-del" data-confirm="Confirmer la suppression">Supprimer</button></div></header>
+    <div class="row"><button class="btn primary" type="button" data-w data-act="of-autosend">Envoyer aux responsables</button><button class="btn" type="button" data-act="mail" data-kind="of">Envoyer par e-mail (manuel)</button><button class="btn" type="button" data-pdf data-act="print" data-kind="of">Imprimer</button><button class="btn" type="button" data-pdf data-act="pdf" data-kind="of">Télécharger le PDF</button><button class="btn" type="button" data-w data-act="bl-new" data-id="${esc(o.id)}" ${s.st==='livre'?'disabled title="Commande entièrement livrée"':''}>Nouveau bon de livraison</button><button class="btn" type="button" data-w data-act="of-edit">Modifier</button><button class="btn danger" type="button" data-w data-act="of-del" data-confirm="Confirmer la suppression">Supprimer</button></div></header>
   <section class="card"><dl class="kv" style="margin:0">
     <div><dt>Client</dt><dd>${esc(o.client&&o.client.nom||'—')}${o.client&&o.client.tel?'<br><span class="hint">'+esc(o.client.tel)+'</span>':''}</dd></div>
     <div><dt>Chantier / adresse</dt><dd>${esc(o.client&&o.client.adresse||'—')}</dd></div>
     <div><dt>Devis d'origine</dt><dd>${o.devisId && S.devis.some(d=>d.id===o.devisId) ? `<button class="link" type="button" data-act="open-devis" data-id="${esc(o.devisId)}">${esc(o.devisNumero||'')}</button>` : `<span class="mono">${esc(o.devisNumero||'—')}</span>`}</dd></div>
     <div><dt>Émis le</dt><dd class="num">${fDate(o.date)}</dd></div>
     <div><dt>Livraison prévue</dt><dd class="num">${fDate(o.echeance)}</dd></div>
-    <div><dt>Envoi par e-mail</dt><dd>${o.envoi ? 'Envoyé à '+esc(o.envoi.a||'l\'usine')+' le '+fDate(o.envoi.date) : '<span class="hint">Pas encore envoyé</span>'}</dd></div>
+    <div><dt>Envoi par e-mail</dt><dd>${o.envoi ? (o.envoi.auto?'Envoi automatique à ':'Envoyé à ')+esc(o.envoi.a||'l\'usine')+' le '+fDate(o.envoi.date) : '<span class="hint">Pas encore envoyé</span>'}</dd></div>
   </dl>${o.instructions?`<div><span class="hint">Instructions pour l'usine</span><p style="white-space:pre-line">${esc(o.instructions)}</p></div>`:''}</section>
-  <section class="card"><div class="card-h"><h2>Produits à fabriquer</h2><div class="legend"><span><i class="key" style="background:var(--s2)"></i>Fabriqué</span><span><i class="key" style="background:var(--s3)"></i>Livré</span></div></div><div class="tw"><table style="min-width:640px"><thead><tr><th>Produit</th><th class="r">Commandé</th><th class="r">Fabriqué</th><th class="r">Livré</th><th class="r">Reste à fabriquer</th><th>Avancement</th></tr></thead><tbody>${rows}</tbody></table></div></section>
+  <section class="card"><div class="card-h"><h2>Produits à fabriquer</h2><div class="legend"><span><i class="key" style="background:var(--s2)"></i>Fabriqué</span><span><i class="key" style="background:var(--s3)"></i>Livré</span></div></div><div class="tw"><table style="min-width:720px"><thead><tr><th>Produit</th><th class="r">Commandé</th><th class="r">Fabriqué</th><th class="r">Livré</th><th class="r">Reste à fabriquer</th><th class="r">Reste à livrer</th><th>Avancement</th></tr></thead><tbody>${rows}</tbody></table></div></section>
   <section class="card" data-w><h2>Saisir une fabrication ou une livraison</h2>
     <div class="row"><div class="seg" role="group" aria-label="Type de mouvement"><button type="button" data-act="mv-type" data-val="fab" aria-pressed="${mv.type==='fab'}">Fabrication</button><button type="button" data-act="mv-type" data-val="liv" aria-pressed="${mv.type==='liv'}">Livraison</button></div></div>
-    <div class="grid2">
+    ${mv.type==='liv' ? `<p class="hint">Les livraisons se saisissent avec un bon de livraison : il déduit automatiquement les quantités de la commande, partiellement ou en totalité, et s'imprime pour la signature du client.</p>
+    <div class="row"><button class="btn primary" type="button" data-act="bl-new" data-id="${esc(o.id)}" ${s.st==='livre'?'disabled':''}>Créer un bon de livraison</button></div>` : `<div class="grid2">
       <label class="f">Date<input class="in" id="mv-date" type="date" data-bind="mv:date" value="${esc(mv.date)}"></label>
       <label class="f">Produit<select class="in" id="mv-pid" data-bind="mv:pid">${o.lignes.map(l => `<option value="${esc(l.pid)}" ${mv.pid===l.pid?'selected':''}>${esc(l.designation)}</option>`).join('')}</select></label>
       <label class="f">Quantité<input class="in r" id="mv-qte" type="number" min="1" step="1" inputmode="numeric" data-bind="mv:qte" value="${esc(mv.qte)}"></label>
       <label class="f">${mv.type==='liv'?'N° de bon de livraison, camion…':'Four, équipe, remarque…'}<input class="in" id="mv-note" data-bind="mv:note" value="${esc(mv.note)}"></label>
     </div>
     <p class="err" id="mv-err" hidden></p>
-    <div class="row"><button class="btn primary" type="button" data-act="mv-add">${mv.type==='liv'?'Enregistrer la livraison':'Enregistrer la fabrication'}</button></div>
+    <div class="row"><button class="btn primary" type="button" data-act="mv-add">Enregistrer la fabrication</button></div>`}
   </section>
   <section class="card"><h2>Journal des mouvements</h2>${jr ? `<div class="journal">${jr}</div>` : `<p class="hint">Aucune fabrication ni livraison saisie pour cet ordre.</p>`}</section>`;
 }
 
-function pendingReqs(){ const known = new Set(S.utilisateurs.map(u => u.uid).filter(Boolean)); return S.demandes.filter(d => !known.has(d.id)); }
-
-/* ---------- espace administrateur ---------- */
-V.admin = () => {
-  const reqs = pendingReqs(), us = S.utilisateurs;
-  const uAct = us.filter(u => u.actif!==false && u.uid).length, uAtt = us.filter(u => u.actif!==false && !u.uid).length, uOff = us.filter(u => u.actif===false).length;
-  const pOn = S.produits.filter(p => p.actif!==false).length, pOff = S.produits.length - pOn;
-  const tile = (l, v, d) => `<div class="tile"><span class="l">${l}</span><span class="v">${v}</span><span class="d">${d}</span></div>`;
-  const qa = (cls, attrs, t, d) => `<button class="qa-b ${cls}" type="button" ${attrs}><b>${t}</b><span>${d}</span></button>`;
-  const pl = {admin:'acc', utilisateur:'', lecture:''};
-  const etat = u => u.actif===false ? '<span class="pill crit"><span aria-hidden="true">✕</span>Désactivé</span>' : u.uid ? '<span class="pill good"><i class="st f" aria-hidden="true"></i>Actif</span>' : '<span class="pill warn"><i class="st h" aria-hidden="true"></i>En attente</span>';
-  const lastP = [...S.produits].sort((a,b) => String(b.majLe||'').localeCompare(String(a.majLe||''))).slice(0,6);
-  return `<header class="vh"><div><h1>Espace administrateur</h1><p class="sub">Comptes des utilisateurs, catalogue des produits et réglages de la plateforme</p></div></header>
-  ${reqs.length ? `<div class="banner"><span><b>${reqs.length} demande${reqs.length>1?'s':''} d'accès</b> en attente d'approbation.</span><button class="btn sm" type="button" data-act="nav" data-v="utilisateurs">Traiter les demandes</button></div>` : ''}
-  <section class="tiles">
-    ${tile('Utilisateurs actifs', uAct, uAtt ? uAtt+' en attente de première connexion' : 'tous connectés au moins une fois')}
-    ${tile('Devis', S.devis.length, S.ordres.length+' ordre(s) de fabrication')}
-    ${tile('Produits au catalogue', pOn, pOff ? pOff+' masqué(s) dans les devis' : 'tous proposés dans les devis')}
-    ${tile('Clients', S.clients.length, 'dans le fichier clients')}
-  </section>
-  <section class="qa">
-    ${qa('main', 'data-act="user-edit" data-id=""', 'Créer un utilisateur', 'Nom, e-mail, rôle et mot de passe provisoire')}
-    ${qa('main', 'data-act="prod-edit" data-id=""', 'Ajouter un produit', 'Référence, format et prix de la liste')}
-    ${qa('', 'data-act="client-edit" data-id=""', 'Nouveau client', 'Fiche utilisée dans les devis')}
-    ${qa('', 'data-act="nav" data-v="parametres"', 'Paramètres', 'Coordonnées, AIB, TVA, mentions des devis')}
-  </section>
-  <div class="two">
-    <section class="card"><div class="card-h"><h2>Utilisateurs</h2><button class="btn sm ghost" type="button" data-act="nav" data-v="utilisateurs">Gérer les utilisateurs</button></div>
-      ${us.length ? `<div class="tw"><table><thead><tr><th>Nom</th><th>Rôle</th><th>État</th><th></th></tr></thead><tbody>${us.slice(0,8).map(u => `<tr><td><b>${esc(u.nom)}</b><br><span class="hint">${esc(u.email||'—')}</span></td><td><span class="pill ${pl[u.role]||''}">${ROLES[u.role]||esc(u.role)}</span></td><td>${etat(u)}</td><td class="r"><button class="btn sm" type="button" data-act="user-edit" data-id="${esc(u.id)}">Modifier</button></td></tr>`).join('')}</tbody></table></div>${us.length>8 ? `<p class="hint">Et ${us.length-8} autre(s).</p>` : ''}` : `<p class="hint">Aucun utilisateur enregistré. Créez les comptes des commerciaux, du responsable de production et de la comptabilité.</p>`}
-      <p class="hint">${uOff ? uOff+' compte(s) désactivé(s). ' : ''}Après la création, envoyez l'invitation avec « Inviter » dans l'onglet Utilisateurs et communiquez le mot de passe provisoire séparément.</p>
-    </section>
-    <section class="card"><div class="card-h"><h2>Produits récemment modifiés</h2><button class="btn sm ghost" type="button" data-act="nav" data-v="catalogue">Gérer le catalogue</button></div>
-      ${lastP.length ? `<div class="tw"><table><thead><tr><th>Produit</th><th class="r">Prix liste<br>(AIB incl.)</th><th class="r">Prix HT</th><th></th></tr></thead><tbody>${lastP.map(p => `<tr><td><span class="mono">${esc(p.ref||'—')}</span> ${esc(p.nom)}${p.actif===false?' <span class="pill">Masqué</span>':''}</td><td class="r">${fP(r2((+p.prix||0)*aibK()))}</td><td class="r">${fP(p.prix)}</td><td class="r"><button class="btn sm" type="button" data-act="prod-edit" data-id="${esc(p.id)}">Modifier</button></td></tr>`).join('')}</tbody></table></div>` : `<p class="hint">Le catalogue est vide.</p>`}
-    </section>
-  </div>
-  <section class="card"><h2>Importer des données</h2><p class="hint">Reprend un fichier d'export (produits, clients, devis, ordres, paramètres), par exemple celui de l'ancienne version dans Claude. Les fiches de même identifiant sont remplacées ; rien n'est supprimé.</p>
-    <div class="row"><input class="in" id="imp-file" type="file" accept="application/json,.json" style="width:auto;max-width:100%"><button class="btn" type="button" data-act="import">Importer le fichier</button></div><p class="hint" id="imp-msg">${esc(S.impMsg||'')}</p></section>`;
-};
-
 /* ---------- catalogue ---------- */
+/* ---------- livraisons ---------- */
+V.livraisons = () => {
+  if (S.bl) return blForm();
+  if (S.blShow){ const o = S.ordres.find(x => x.id===S.blShow.oid), b = o && (o.livraisons||[]).find(x => x.id===S.blShow.id); if (b) return blDetail(o, b); S.blShow = null; }
+  const head = `<header class="vh"><div><h1>Livraisons</h1><p class="sub">Livraisons partielles ou totales, déduites automatiquement des commandes</p></div><button class="btn primary" type="button" data-w data-act="bl-new" ${S.ordres.some(o => livEtat(o)!=='livree')?'':'disabled'}>Nouveau bon de livraison</button></header>`;
+  if (!S.ordres.length) return head + `<div class="empty"><strong>Aucune commande à livrer</strong><p>Une commande apparaît ici dès qu'un devis est confirmé et que son ordre de fabrication est émis.</p><button class="btn" type="button" data-act="nav" data-v="devis">Voir les devis</button></div>`;
+  const et = S.ordres.map(o => [o, livEtat(o)]), cnt = k => et.filter(([,e]) => k==='tous' || e===k || (k==='alivrer' && e==='partielle')).length;
+  const resteTot = S.ordres.reduce((a,o) => a + ofReste(o).reduce((s,x)=>s+x.reste,0), 0), dispoTot = S.ordres.reduce((a,o) => a + ofReste(o).reduce((s,x)=>s+x.dispo,0), 0);
+  const bls = allBL(), mois = today().slice(0,7), livMois = bls.filter(b => String(b.date||'').slice(0,7)===mois).reduce((a,b)=>a+b.qte,0);
+  const tiles = `<section class="tiles">
+    <div class="tile"><span class="l">Commandes à livrer</span><span class="v">${fNum(cnt('alivrer'))}</span><span class="d">dont ${fNum(cnt('partielle'))} livrée(s) en partie</span></div>
+    <div class="tile"><span class="l">Reste à livrer</span><span class="v">${fNum(resteTot)}</span><span class="d">unités, toutes commandes</span></div>
+    <div class="tile"><span class="l">Prêt à livrer</span><span class="v">${fNum(dispoTot)}</span><span class="d">fabriqué, pas encore livré</span></div>
+    <div class="tile"><span class="l"><i class="key" style="background:var(--s3)"></i>Livré ce mois</span><span class="v">${fNum(livMois)}</span><span class="d">${bls.filter(b => String(b.date||'').slice(0,7)===mois).length} bon(s) de livraison</span></div>
+  </section>`;
+  const chips = [['alivrer','À livrer'],['partielle','Livrées en partie'],['livree','Livrées'],['tous','Toutes']];
+  const rows = et.filter(([,e]) => S.fLiv==='tous' || e===S.fLiv || (S.fLiv==='alivrer' && e==='partielle')).map(([o,e]) => { const s = ofStats(o), r = ofReste(o), reste = r.reduce((a,x)=>a+x.reste,0), dispo = r.reduce((a,x)=>a+x.dispo,0);
+    return `<tr><td><button class="link mono" type="button" data-act="open-of" data-id="${esc(o.id)}">${esc(o.numero)}</button><br><span class="hint">prévue le ${fDate(o.echeance)}</span></td><td>${esc(o.client&&o.client.nom||'—')}</td><td class="r">${fNum(s.Q)}</td><td class="r">${fNum(s.L)}</td><td class="r"><b>${fNum(reste)}</b></td><td class="r">${fNum(dispo)}</td><td>${pill(LST,e)}${s.retard?' <span class="pill crit"><span aria-hidden="true">▲</span>En retard</span>':''}</td><td class="r">${e!=='livree'?`<button class="btn sm" type="button" data-w data-act="bl-new" data-id="${esc(o.id)}">Livrer</button>`:''}</td></tr>`; }).join('');
+  const tCmd = `<section class="card"><div class="card-h"><h2>Commandes</h2><div class="seg" role="group" aria-label="État de livraison">${chips.map(([k,l]) => `<button type="button" data-act="set" data-k="fLiv" data-val="${k}" aria-pressed="${S.fLiv===k}">${l}<span class="c">${cnt(k)}</span></button>`).join('')}</div></div>
+    ${rows ? `<div class="tw"><table style="min-width:760px"><thead><tr><th>Ordre</th><th>Client</th><th class="r">Commandé</th><th class="r">Livré</th><th class="r">Reste à livrer</th><th class="r">Prêt à livrer</th><th>État</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<p class="hint">Aucune commande dans cet état.</p>`}</section>`;
+  const tBl = `<section class="card"><h2>Bons de livraison</h2>${bls.length ? `<div class="tw"><table style="min-width:680px"><thead><tr><th>N° de bon</th><th>Date</th><th>Ordre</th><th>Client</th><th class="r">Quantité</th><th>Type</th></tr></thead><tbody>${bls.slice(0,200).map(b => { const d = b.ancien ? null : blDoc(b.o, b);
+      return `<tr>${b.ancien ? `<td><span class="hint">Saisie directe</span>${b.note?`<br><span class="hint">${esc(b.note)}</span>`:''}</td>` : `<td><button class="link mono" type="button" data-act="bl-open" data-id="${esc(b.id)}" data-val="${esc(b.o.id)}">${esc(b.numero)}</button></td>`}<td class="num">${fDate(b.date)}</td><td class="mono">${esc(b.o.numero)}</td><td>${esc(b.o.client&&b.o.client.nom||'—')}</td><td class="r">${fNum(b.qte)}</td><td>${d ? (d.totale ? '<span class="pill good">Totale (solde)</span>' : '<span class="pill warn">Partielle</span>') : ''}</td></tr>`; }).join('')}</tbody></table></div>` : `<p class="hint">Aucun bon de livraison pour le moment.</p>`}</section>`;
+  return head + tiles + tCmd + tBl;
+};
+function blForm(){
+  const b = S.bl, o = S.ordres.find(x => x.id===b.oid), dis = !S.canWrite ? 'disabled' : '';
+  const open = S.ordres.filter(x => livEtat(x)!=='livree' || x.id===b.oid);
+  const head = `<header class="vh"><div><button class="crumb" type="button" data-act="bl-cancel">← Livraisons</button><h1>Nouveau bon de livraison</h1><p class="sub">Les quantités saisies sont déduites automatiquement de la commande</p></div></header>`;
+  const pick = `<section class="card"><label class="f">Commande à livrer<select class="in" id="bl-of" data-on="bl-of" ${dis}><option value="">Choisir un ordre de fabrication…</option>${open.map(x => { const r = ofReste(x).reduce((a,y)=>a+y.reste,0); return `<option value="${esc(x.id)}" ${x.id===b.oid?'selected':''}>${esc(x.numero)} · ${esc(x.client&&x.client.nom||'—')} · reste ${fNum(r)} à livrer</option>`; }).join('')}</select></label></section>`;
+  if (!o) return head + pick;
+  const r = ofReste(o), tot = r.reduce((a,x,i)=>a+(+b.q[i]||0),0), resteApres = r.reduce((a,x,i)=>a+Math.max(0,x.reste-(+b.q[i]||0)),0);
+  const lines = r.map((x,i) => `<tr><td>${x.l.ref?`<span class="mono">${esc(x.l.ref)}</span><br>`:''}${esc(x.l.designation)}</td><td class="r">${fNum(x.q)} <span class="hint">${esc(x.l.unite||'')}</span></td><td class="r">${fNum(x.liv)}</td><td class="r"><b>${fNum(x.reste)}</b></td><td class="r">${fNum(x.dispo)}</td>
+    <td style="width:120px">${x.reste>0 ? `<input class="in r" id="bl-q-${i}" type="number" min="0" max="${x.reste}" step="1" inputmode="numeric" data-bind="bl:q.${i}" data-re="1" value="${b.q[i]===''||b.q[i]==null?'':+b.q[i]}" aria-label="Quantité livrée : ${esc(x.l.designation)}" ${dis}>` : '<span class="hint">Livré</span>'}</td></tr>`).join('');
+  const lieuDef = (S.devis.find(d => d.id===o.devisId)||{}).livLieu || (o.client&&o.client.adresse) || '';
+  const resume = tot>0 ? (resteApres===0 ? `<p class="banner info" style="margin:0"><span><b>Livraison totale</b> : la commande ${esc(o.numero)} sera entièrement livrée (${fNum(tot)} unités).</span></p>` : `<p class="banner info" style="margin:0"><span><b>Livraison partielle</b> : ${fNum(tot)} unité(s) livrée(s) ; il restera <b>${fNum(resteApres)}</b> unité(s) à livrer sur la commande.</span></p>`) : '';
+  return head + pick + `<section class="card"><div class="card-h"><h2>Quantités à livrer</h2><div class="row"><button class="btn sm" type="button" data-act="bl-tout" ${dis}>Livraison totale (tout le reste)</button><button class="btn sm ghost" type="button" data-act="bl-vider" ${dis}>Vider</button></div></div>
+    <div class="tw"><table style="min-width:720px"><thead><tr><th>Produit</th><th class="r">Commandé</th><th class="r">Déjà livré</th><th class="r">Reste à livrer</th><th class="r">Prêt (fabriqué)</th><th class="r">Livré ce jour</th></tr></thead><tbody>${lines}</tbody></table></div>${resume}</section>
+  <section class="card"><h2>Informations du bon</h2><div class="grid2">
+    <label class="f">Date de livraison<input class="in" id="bl-date" type="date" data-bind="bl:date" value="${esc(b.date)}" ${dis}></label>
+    <label class="f">Lieu de livraison<input class="in" id="bl-lieu" data-bind="bl:lieu" value="${esc(b.lieu==null?lieuDef:b.lieu)}" placeholder="Chantier, adresse…" ${dis}></label>
+    <label class="f">Mode de transport<select class="in" id="bl-tr" data-bind="bl:transport" ${dis}>${['Camion Nature Brique','Enlèvement par le client','Transporteur du client'].map(t => `<option ${b.transport===t?'selected':''}>${t}</option>`).join('')}</select></label>
+    <label class="f">Véhicule (immatriculation) et chauffeur<input class="in" id="bl-veh" data-bind="bl:vehicule" value="${esc(b.vehicule||'')}" placeholder="ex. AB 1234 RB, M. Koffi" ${dis}></label>
+  </div><label class="f">Observations<textarea class="in" id="bl-note" data-bind="bl:note" ${dis}>${esc(b.note||'')}</textarea></label>
+  <p class="err" id="bl-err" hidden></p>
+  <div class="row"><button class="btn primary" type="button" data-w data-act="bl-save">Enregistrer le bon de livraison</button><button class="btn ghost" type="button" data-act="bl-cancel">Annuler</button></div></section>`;
+}
+function blDetail(o, b){
+  const d = blDoc(o, b);
+  const rows = d.lignes.map(x => `<tr><td>${x.ref?`<span class="mono">${esc(x.ref)}</span><br>`:''}${esc(x.designation)}</td><td class="r">${fNum(x.cmd)} <span class="hint">${esc(x.unite||'')}</span></td><td class="r">${fNum(x.prec)}</td><td class="r"><b>${fNum(x.ici)}</b></td><td class="r">${fNum(x.cumul)}</td><td class="r">${fNum(x.reste)}</td></tr>`).join('');
+  return `<header class="vh"><div><button class="crumb" type="button" data-act="nav" data-v="livraisons">← Livraisons</button><h1>Bon de livraison <span class="mono" style="font-size:.8em">${esc(b.numero)}</span></h1><p class="sub">${d.totale ? '<span class="pill good">Livraison totale : commande soldée</span>' : `<span class="pill warn">Livraison partielle</span> <span class="hint">reste ${fNum(d.resteTot)} à livrer après ce bon</span>`}</p></div>
+    <div class="row"><button class="btn primary" type="button" data-pdf data-act="print" data-kind="bl">Imprimer</button><button class="btn" type="button" data-pdf data-act="pdf" data-kind="bl">Télécharger le PDF</button><button class="btn" type="button" data-act="open-of" data-id="${esc(o.id)}">Voir l'ordre ${esc(o.numero)}</button><button class="btn danger" type="button" data-w data-act="bl-del" data-confirm="Confirmer la suppression">Supprimer</button></div></header>
+  <section class="card"><dl class="kv" style="margin:0">
+    <div><dt>Client</dt><dd>${esc(d.client.nom||'—')}${d.client.tel?'<br><span class="hint">'+esc(d.client.tel)+'</span>':''}</dd></div>
+    <div><dt>Date</dt><dd class="num">${fDate(b.date)}</dd></div>
+    <div><dt>Lieu de livraison</dt><dd>${esc(b.lieu||'—')}</dd></div>
+    <div><dt>Transport</dt><dd>${esc(b.transport||'—')}${b.vehicule?'<br><span class="hint">'+esc(b.vehicule)+'</span>':''}</dd></div>
+    <div><dt>Ordre / devis</dt><dd><span class="mono">${esc(o.numero)}</span>${o.devisNumero?' · <span class="mono">'+esc(o.devisNumero)+'</span>':''}</dd></div>
+  </dl>${b.note?`<div><span class="hint">Observations</span><p style="white-space:pre-line">${esc(b.note)}</p></div>`:''}</section>
+  <section class="card"><h2>Produits livrés</h2><div class="tw"><table style="min-width:680px"><thead><tr><th>Produit</th><th class="r">Commandé</th><th class="r">Livré avant</th><th class="r">Livré ce jour</th><th class="r">Cumul livré</th><th class="r">Reste à livrer</th></tr></thead><tbody>${rows || '<tr><td colspan="6" class="hint">Aucune ligne.</td></tr>'}</tbody></table></div></section>`;
+}
+function blStart(oid){ S.bl = {oid: oid||'', q: [], date: today(), lieu: null, transport: 'Camion Nature Brique', vehicule: '', note: ''}; S.blShow = null; S.ofId = null; go('livraisons', true); }
 V.catalogue = () => {
   const adm = S.isAdmin;
-  const head = `<header class="vh"><div><h1>Produits et prix</h1><p class="sub">${adm ? 'Modifiez une référence, une désignation ou un prix directement dans le tableau : la modification est enregistrée dès que vous quittez la case.' : 'Catalogue utilisé dans les devis. Seul un administrateur peut le modifier.'} Les devis déjà émis gardent leurs prix.</p></div><button class="btn primary" type="button" data-adm data-act="prod-edit" data-id="">Ajouter un produit</button></header>`;
+  const head = `<header class="vh"><div><h1>Produits et prix</h1><p class="sub">${adm ? 'Modifiez une référence, une désignation ou un prix directement dans le tableau : la modification est enregistrée dès que vous quittez la case. Les nouveaux devis prennent par défaut le prix « petits projets » ; laissez le prix « gros projets » vide s\'il n\'y en a pas.' : 'Catalogue utilisé dans les devis. Seul un administrateur peut le modifier.'} Les devis déjà émis gardent leurs prix.</p></div><button class="btn primary" type="button" data-adm data-act="prod-edit" data-id="">Ajouter un produit</button></header>`;
   if (!S.produits.length) return head + `<div class="empty"><strong>Catalogue vide</strong><p>Ajoutez vos briques, hourdis, claustras et autres produits avec leur prix unitaire hors taxes. Ils seront proposés dans chaque nouveau devis.</p><button class="btn primary" type="button" data-adm data-act="prod-edit" data-id="">Ajouter un produit</button></div>`;
-  const cell = (p, f, lab, w, num) => `<input class="in ${num?'r':''}" id="pc-${esc(p.id)}-${f}" ${num ? 'type="number" min="0" step="0.01" inputmode="decimal"' : ''} data-on="prod-cell" data-id="${esc(p.id)}" data-f="${f}" value="${esc(S.pedit[p.id+':'+f] ?? p[f] ?? '')}" aria-label="${lab}" style="min-width:${w}px">`;
+  const cell = (p, f, lab, w, num) => `<input class="in ${num?'r':''}" id="pc-${esc(p.id)}-${f}" ${num ? 'type="number" min="0" step="1" inputmode="numeric"' : ''} data-on="prod-cell" data-id="${esc(p.id)}" data-f="${f}" value="${esc(S.pedit[p.id+':'+f] ?? p[f] ?? '')}" aria-label="${lab}" style="min-width:${w}px">`;
   const row = p => adm
-    ? `<tr><td>${cell(p,'ref','Référence',84)}</td><td>${cell(p,'nom','Désignation',190)}</td><td>${cell(p,'format','Format',130)}</td><td>${cell(p,'unite','Unité',74)}</td><td>${cell(p,'prix','Prix unitaire hors taxes',104,true)}</td><td class="r">${fP(r2((+p.prix||0)*aibK()))}</td><td><label class="check"><input type="checkbox" id="pc-${esc(p.id)}-actif" data-on="prod-cell" data-id="${esc(p.id)}" data-f="actif" ${p.actif!==false?'checked':''}>Proposé</label></td><td><button class="btn sm danger" type="button" data-act="prod-del" data-id="${esc(p.id)}" data-confirm="Confirmer le retrait">Retirer</button></td></tr>`
-    : `<tr><td class="mono">${esc(p.ref||'—')}</td><td>${esc(p.nom)}</td><td class="num">${esc(p.format||'—')}</td><td>${esc(p.unite||'')}</td><td class="r">${fP(p.prix)}</td><td class="r">${fP(r2((+p.prix||0)*aibK()))}</td><td>${p.actif!==false?'<span class="pill good"><i class="st f" aria-hidden="true"></i>Au catalogue</span>':'<span class="pill"><i class="st o" aria-hidden="true"></i>Masqué</span>'}</td><td></td></tr>`;
-  return head + `<section class="card"><div class="tw"><table class="${adm?'cat':''}" style="min-width:${adm?960:820}px"><thead><tr><th>Réf.</th><th>Désignation</th><th>Format (mm)</th><th>Unité</th><th class="r">Prix unit. HT (F CFA)</th><th class="r">Prix liste, AIB incl.</th><th>Dans les devis</th><th></th></tr></thead><tbody>${S.produits.map(row).join('')}</tbody></table></div></section>`;
+    ? `<tr><td>${cell(p,'ref','Référence',84)}</td><td>${cell(p,'nom','Désignation',190)}</td><td>${cell(p,'format','Format',130)}</td><td>${cell(p,'unite','Unité',74)}</td><td>${cell(p,'prix','Prix petits projets hors taxes',96,true)}</td><td>${cell(p,'prixGros','Prix gros projets hors taxes',96,true)}</td><td><label class="check"><input type="checkbox" id="pc-${esc(p.id)}-actif" data-on="prod-cell" data-id="${esc(p.id)}" data-f="actif" ${p.actif!==false?'checked':''}>Proposé</label></td><td><button class="btn sm danger" type="button" data-act="prod-del" data-id="${esc(p.id)}" data-confirm="Confirmer le retrait">Retirer</button></td></tr>`
+    : `<tr><td class="mono">${esc(p.ref||'—')}</td><td>${esc(p.nom)}</td><td class="num">${esc(p.format||'—')}</td><td>${esc(p.unite||'')}</td><td class="r">${fF(p.prix)}</td><td class="r">${hasGros(p) ? fF(p.prixGros) : '—'}</td><td>${p.actif!==false?'<span class="pill good"><i class="st f" aria-hidden="true"></i>Au catalogue</span>':'<span class="pill"><i class="st o" aria-hidden="true"></i>Masqué</span>'}</td><td></td></tr>`;
+  const sansGros = S.produits.filter(p => !hasGros(p)).length;
+  const reprise = adm && sansGros===S.produits.length ? `<div class="banner info"><span>Aucun prix « gros projets » n'est encore saisi. Si vos prix actuels sont ceux des gros projets, reprenez-les en un clic, puis saisissez les prix « petits projets ».</span><button class="btn sm" type="button" data-act="prix-gros-reprise">Reprendre les prix actuels comme prix « gros projets »</button></div>` : '';
+  return head + reprise + `<section class="card"><div class="tw"><table class="${adm?'cat':''}" style="min-width:${adm?960:820}px"><thead><tr><th>Réf.</th><th>Désignation</th><th>Format (mm)</th><th>Unité</th><th class="r">Prix HT petits projets (F CFA)</th><th class="r">Prix HT gros projets (F CFA)</th><th>Dans les devis</th><th></th></tr></thead><tbody>${S.produits.map(row).join('')}</tbody></table></div></section>`;
 };
 
 /* ---------- utilisateurs ---------- */
 V.utilisateurs = () => {
-  const head = `<header class="vh"><div><h1>Utilisateurs</h1><p class="sub">Les comptes qui peuvent se connecter à la plateforme, et leur rôle.</p></div><button class="btn primary" type="button" data-adm data-act="user-edit" data-id="">Créer un utilisateur</button></header>`;
-  const how = `<section class="card"><h2>Créer un compte</h2>
-    <ol class="how"><li>Cliquez sur « Créer un utilisateur » : nom, e-mail, rôle et mot de passe provisoire (8 caractères au moins).</li>
-    <li>Cliquez sur « Inviter » : un e-mail prêt à envoyer contient l'adresse du site et l'identifiant. Communiquez le mot de passe provisoire séparément (téléphone, WhatsApp).</li>
-    <li>À sa première connexion, la personne change son mot de passe avec « Mot de passe oublié ? ».</li></ol>
-    <p class="hint">Décocher « Compte actif » ou retirer l'utilisateur coupe immédiatement son accès aux données. Le propriétaire (${esc(OWNER)}) reste toujours administrateur.</p></section>`;
-  if (!S.utilisateurs.length) return head + how + `<div class="empty"><strong>Aucun utilisateur enregistré</strong><p>Créez les comptes des personnes de Nature Brique qui utiliseront la plateforme : commerciaux, responsable de production, comptabilité.</p><button class="btn primary" type="button" data-adm data-act="user-edit" data-id="">Créer un utilisateur</button></div>`;
+  const head = `<header class="vh"><div><h1>Utilisateurs</h1><p class="sub">Les personnes autorisées à utiliser la plateforme, et leur rôle.</p></div><button class="btn primary" type="button" data-adm data-act="user-edit" data-id="">Ajouter un utilisateur</button></header>`;
+  const on = !!cfg().accesRestreint;
+  const how = `<section class="card"><h2>Donner accès à une personne</h2>
+    <ol class="how"><li>Cliquez sur « Ajouter un utilisateur », saisissez son nom, son adresse e-mail, son rôle et un mot de passe provisoire (8 caractères minimum).</li>
+    <li>Communiquez-lui l'adresse du site, son e-mail et ce mot de passe provisoire. Elle peut le changer avec « Mot de passe oublié ? » sur l'écran de connexion.</li>
+    <li>Pour fermer l'accès : « Modifier », décochez « Compte actif ». Le rôle « Lecture seule » permet de consulter sans modifier.</li></ol>
+    <p class="hint">Administrateur : tout, y compris prix, clients et utilisateurs. Utilisateur : devis, ordres, fabrication et livraisons. Lecture seule : consultation. Ces droits sont contrôlés par la base de données, pas seulement par l'affichage.</p></section>`;
+  const known = new Set(S.utilisateurs.map(u => u.uid).filter(Boolean)), pend = S.utilisateurs.filter(u => !u.uid);
+  const reqs = S.demandes.filter(d => !known.has(d.id));
+  const reqSec = reqs.length ? `<section class="card"><h2>Demandes d'accès <span class="pill warn">${reqs.length}</span></h2><div class="tw"><table style="min-width:640px"><thead><tr><th>Nom indiqué</th><th>Demandé le</th><th>Rôle</th><th>Rattacher à</th><th></th></tr></thead><tbody>${reqs.map(d => { const q = S.rq[d.id] || {}; return `<tr><td><b>${esc(d.nom||'Sans nom')}</b></td><td class="num">${fDate(String(d.creeLe||'').slice(0,10))}</td><td><select class="in" id="rq-role-${esc(d.id)}" data-on="rq-field" data-id="${esc(d.id)}" data-f="role" style="min-width:140px">${Object.keys(ROLES).map(r => `<option value="${r}" ${(q.role||'utilisateur')===r?'selected':''}>${ROLES[r]}</option>`).join('')}</select></td><td><select class="in" id="rq-link-${esc(d.id)}" data-on="rq-field" data-id="${esc(d.id)}" data-f="link" style="min-width:170px"><option value="">Nouvel utilisateur</option>${pend.map(u => `<option value="${esc(u.id)}" ${q.link===u.id?'selected':''}>${esc(u.nom)}</option>`).join('')}</select></td><td><div class="row" style="justify-content:flex-end;flex-wrap:nowrap"><button class="btn sm primary" type="button" data-act="req-ok" data-id="${esc(d.id)}">Approuver</button><button class="btn sm danger" type="button" data-act="req-no" data-id="${esc(d.id)}" data-confirm="Confirmer">Refuser</button></div></td></tr>`; }).join('')}</tbody></table></div></section>` : '';
+  if (!S.utilisateurs.length) return head + reqSec + how + `<div class="empty"><strong>Aucun utilisateur enregistré</strong><p>Ajoutez les personnes de Nature Brique qui utiliseront la plateforme : commerciaux, responsable de production, comptabilité.</p><button class="btn primary" type="button" data-adm data-act="user-edit" data-id="">Ajouter un utilisateur</button></div>`;
   const pl = {admin:'acc', utilisateur:'', lecture:''};
-  return head + how + `<section class="card"><div class="tw"><table style="min-width:680px"><thead><tr><th>Nom</th><th>E-mail de connexion</th><th>Rôle</th><th>État</th><th></th></tr></thead><tbody>${S.utilisateurs.map(u => `<tr><td><b>${esc(u.nom)}</b>${S.myRec && S.myRec.id===u.id ? ' <span class="hint">(vous)</span>' : ''}</td><td>${esc(u.email||'—')}</td><td><span class="pill ${pl[u.role]||''}">${ROLES[u.role]||esc(u.role)}</span></td><td>${u.actif===false ? '<span class="pill crit"><span aria-hidden="true">✕</span>Désactivé</span>' : '<span class="pill good"><i class="st f" aria-hidden="true"></i>Actif</span>'}</td><td><div class="row" style="justify-content:flex-end;flex-wrap:nowrap"><button class="btn sm" type="button" data-act="user-invite" data-id="${esc(u.id)}">Inviter</button><button class="btn sm" type="button" data-act="user-edit" data-id="${esc(u.id)}">Modifier</button><button class="btn sm danger" type="button" data-act="user-del" data-id="${esc(u.id)}" data-confirm="Confirmer">Retirer</button></div></td></tr>`).join('')}</tbody></table></div></section>`;
+  return head + reqSec + how + `<section class="card"><div class="tw"><table style="min-width:680px"><thead><tr><th>Nom</th><th>E-mail de connexion</th><th>Rôle</th><th>État</th><th></th></tr></thead><tbody>${S.utilisateurs.map(u => `<tr><td><b>${esc(u.nom)}</b>${S.myRec && S.myRec.id===u.id ? ' <span class="hint">(vous)</span>' : ''}</td><td>${esc(u.email||'—')}</td><td><span class="pill ${pl[u.role]||''}">${ROLES[u.role]||esc(u.role)}</span></td><td>${u.actif===false ? '<span class="pill crit"><span aria-hidden="true">✕</span>Désactivé</span>' : u.uid ? '<span class="pill good"><i class="st f" aria-hidden="true"></i>Actif</span>' : '<span class="pill warn">Non relié</span>'}</td><td><div class="row" style="justify-content:flex-end;flex-wrap:nowrap"><button class="btn sm" type="button" data-act="user-invite" data-id="${esc(u.id)}">Mot de passe</button><button class="btn sm" type="button" data-act="user-edit" data-id="${esc(u.id)}">Modifier</button><button class="btn sm danger" type="button" data-act="user-del" data-id="${esc(u.id)}" data-confirm="Confirmer">Retirer</button></div></td></tr>`).join('')}</tbody></table></div></section>`;
 };
 function userDlg(id){
   const u = S.utilisateurs.find(x => x.id===id) || {nom:'', email:'', role:'utilisateur', actif:true};
-  openDlg(`<h2>${id?"Modifier l'utilisateur":'Créer un utilisateur'}</h2>
+  openDlg(`<h2>${id?"Modifier l'utilisateur":'Ajouter un utilisateur'}</h2>
   <div class="grid2">
     <label class="f">Nom<input class="in" id="u-nom" value="${esc(u.nom)}" autocomplete="off"></label>
-    <label class="f">E-mail de connexion<input class="in" id="u-mail" type="email" value="${esc(u.email)}" placeholder="prenom@naturebrique.com" ${id?'disabled':''}></label>
+    <label class="f">Adresse e-mail (identifiant de connexion)<input class="in" id="u-mail" type="email" value="${esc(u.email)}" ${id?'readonly':''} placeholder="prenom@exemple.com"></label>
+    ${id ? '' : '<label class="f">Mot de passe provisoire<input class="in" id="u-pwd" type="text" autocomplete="off" placeholder="8 caractères minimum"></label>'}
     <label class="f">Rôle<select class="in" id="u-role">${Object.keys(ROLES).map(r => `<option value="${r}" ${u.role===r?'selected':''}>${ROLES[r]}</option>`).join('')}</select></label>
-    ${id ? '' : `<label class="f">Mot de passe provisoire<input class="in" id="u-pwd" type="text" autocomplete="off" placeholder="8 caractères au moins"></label>`}
   </div>
   <label class="check"><input type="checkbox" id="u-actif" ${u.actif!==false?'checked':''}>Compte actif</label>
-  <p class="hint">Administrateur : tout. Utilisateur : devis, ordres, fabrication et livraisons. Lecture seule : consultation.${id ? " L'adresse de connexion ne se modifie pas ici." : ''}</p>
+  <p class="hint">Administrateur : tout. Utilisateur : devis, ordres, fabrication et livraisons. Lecture seule : consultation.</p>
   <p class="err" id="u-err" hidden></p>
-  <div class="dlg-f">${id && u.email ? `<button class="btn" type="button" data-act="user-reset" data-id="${esc(id)}">Envoyer un e-mail de nouveau mot de passe</button>` : ''}<button class="btn" type="button" data-act="dlg-close">Annuler</button><button class="btn primary" type="button" data-act="user-save" data-id="${esc(id||'')}">${id?'Enregistrer':'Créer le compte'}</button></div>`);
+  <div class="dlg-f"><button class="btn" type="button" data-act="dlg-close">Annuler</button><button class="btn primary" type="button" data-act="user-save" data-id="${esc(id||'')}">${id?'Enregistrer':"Créer le compte"}</button></div>`);
 }
 let uq = 0;
 async function userSearch(q){
@@ -894,7 +997,11 @@ V.parametres = () => {
     <label class="f">Raison sociale<input class="in" id="g-soc" data-bind="cfg:societe" value="${esc(c.societe)}" ${dis}></label>
     <label class="f">Téléphone<input class="in" id="g-tel" data-bind="cfg:tel" value="${esc(c.tel)}" ${dis}></label>
     <label class="f">E-mail commercial<input class="in" id="g-mail" type="email" data-bind="cfg:email" value="${esc(c.email)}" ${dis}></label>
-    <label class="f">E-mail de l'usine (destinataire des ordres)<input class="in" id="g-atl" type="email" data-bind="cfg:emailAtelier" value="${esc(c.emailAtelier)}" ${dis}></label>
+    <label class="f">Responsables recevant les ordres de fabrication (e-mails séparés par une virgule)<input class="in" id="g-atl" data-bind="cfg:emailAtelier" value="${esc(c.emailAtelier)}" placeholder="usine@…, responsable.production@…" ${dis}></label>
+    <label class="f">Copie systématique (direction, facultatif)<input class="in" id="g-cc" data-bind="cfg:emailCopie" value="${esc(c.emailCopie)}" ${dis}></label>
+    <label class="f">Capital social<input class="in" id="g-cap" data-bind="cfg:capital" value="${esc(c.capital)}" ${dis}></label>
+    <label class="f">RCCM<input class="in" id="g-rccm" data-bind="cfg:rccm" value="${esc(c.rccm)}" ${dis}></label>
+    <label class="f">IFU<input class="in" id="g-ifu" data-bind="cfg:ifu" value="${esc(c.ifu)}" ${dis}></label>
     <label class="f">Compte Gmail utilisé pour envoyer les e-mails<input class="in" id="g-env" type="email" data-bind="cfg:emailEnvoi" value="${esc(c.emailEnvoi)}" placeholder="adresse@gmail.com" ${dis}></label>
     <label class="f">Siège social<input class="in" id="g-siege" data-bind="cfg:siege" value="${esc(c.siege)}" ${dis}></label>
     <label class="f">Site de production<input class="in" id="g-usine" data-bind="cfg:usine" value="${esc(c.usine)}" ${dis}></label>
@@ -902,11 +1009,15 @@ V.parametres = () => {
     <label class="f">TVA par défaut (%)<input class="in r" id="g-tva" type="number" min="0" max="100" step="0.5" data-bind="cfg:tva" value="${+c.tva||0}" ${dis}></label>
     <label class="f">Validité d'un devis (jours)<input class="in r" id="g-val" type="number" min="1" step="1" data-bind="cfg:validite" value="${+c.validite||30}" ${dis}></label>
   </div>
+  <label class="check"><input type="checkbox" id="g-auto" data-bind="cfg:envoiAuto" ${c.envoiAuto!==false?'checked':''} ${dis}>Envoyer automatiquement chaque ordre de fabrication (avec le PDF) aux responsables dès son émission</label>
   <label class="f">Mentions en bas des devis (RCCM, IFU, conditions de paiement…)<textarea class="in" id="g-ment" data-bind="cfg:mentions" ${dis}>${esc(c.mentions)}</textarea></label>
+  <h2 style="margin-top:18px">Conditions générales de vente</h2>
+  <label class="check"><input type="checkbox" id="g-cgvauto" data-bind="cfg:cgvAuto" ${c.cgvAuto!==false?'checked':''} ${dis}>Imprimer automatiquement les conditions générales de vente à la suite de chaque devis (PDF téléchargé ou envoyé)</label>
+  <label class="f">Texte des conditions générales de vente (une ligne commençant par « Article » s'imprime comme un titre)<textarea class="in" id="g-cgv" data-bind="cfg:cgv" style="min-height:260px" ${dis}>${esc(c.cgv)}</textarea></label>
   <div class="row" data-adm><button class="btn primary" type="button" data-act="cfg-save">Enregistrer les paramètres</button></div></section>
-  <section class="card"><h2>Accès et rôles</h2><p>La plateforme est privée : seules les personnes dont un administrateur a créé le compte peuvent se connecter et lire les données. L'onglet « Utilisateurs » gère les comptes et les rôles. Votre accès actuel : <b>${S.isAdmin ? 'administrateur' : S.canWrite ? 'utilisateur' : 'lecture seule'}</b>.</p>
-  <div class="tw"><table style="min-width:420px"><thead><tr><th>Rôle</th><th>Droits</th></tr></thead><tbody>
-    <tr><td><b>Administrateur</b></td><td>Tout : produits et prix, clients, paramètres, devis, ordres</td></tr>
+  <section class="card"><h2>Accès et rôles</h2><p>La plateforme est privée : il faut un compte créé par un administrateur (onglet « Utilisateurs »). Votre accès actuel : <b>${S.isAdmin ? 'administrateur' : S.canWrite ? 'utilisateur' : 'lecture seule'}</b>.</p>
+  <div class="tw"><table style="min-width:520px"><thead><tr><th>Rôle</th><th>Droits</th></tr></thead><tbody>
+    <tr><td><b>Administrateur</b></td><td>Tout : produits et prix, clients, paramètres, utilisateurs, devis, ordres</td></tr>
     <tr><td><b>Utilisateur</b></td><td>Devis, ordres de fabrication, saisie de la fabrication et des livraisons</td></tr>
     <tr><td><b>Lecture seule</b></td><td>Consultation, sans aucune modification</td></tr>
   </tbody></table></div></section>
@@ -924,25 +1035,19 @@ function armed(btn){
   return false;
 }
 function prodDlg(id){
-  const p = S.produits.find(x => x.id===id) || {ref:'', nom:'', format:'', unite:'pièce', prix:'', actif:true};
+  const p = S.produits.find(x => x.id===id) || {ref:'', nom:'', format:'', unite:'pièce', prix:'', prixGros:'', actif:true};
   openDlg(`<h2>${id?'Modifier le produit':'Ajouter un produit'}</h2>
   <div class="grid2">
-    <label class="f">Référence<input class="in" id="p-ref" value="${esc(p.ref)}" placeholder="BC-01"></label>
+    <label class="f">Référence<input class="in" id="p-ref" value="${esc(p.ref)}" placeholder="BP-22"></label>
     <label class="f">Désignation<input class="in" id="p-nom" value="${esc(p.nom)}" placeholder="Brique pleine"></label>
     <label class="f">Format L × l × h (mm)<input class="in" id="p-format" value="${esc(p.format)}" placeholder="220 × 110 × 60"></label>
     <label class="f">Unité de vente<input class="in" id="p-unite" value="${esc(p.unite)}" placeholder="pièce, m², palette"></label>
-    <label class="f">Prix de la liste, HTVA AIB incluse (F CFA)<input class="in r" id="p-liste" type="number" min="0" step="0.01" inputmode="decimal" value="${p.prix===''?'':r2((+p.prix||0)*aibK())}"></label>
-    <label class="f">Prix unitaire HT enregistré (F CFA)<input class="in r" id="p-prix" type="number" min="0" step="0.01" inputmode="decimal" value="${esc(p.prix)}"></label>
+    <label class="f">Prix HT petits projets (F CFA)<input class="in r" id="p-prix" type="number" min="0" step="1" inputmode="numeric" value="${esc(p.prix)}"></label>
+    <label class="f">Prix HT gros projets (F CFA, facultatif)<input class="in r" id="p-prixgros" type="number" min="0" step="1" inputmode="numeric" value="${esc(p.prixGros??'')}"></label>
   </div>
-  <p class="calc" id="p-calc">${prodCalc(p.prix)}</p>
   <label class="check"><input type="checkbox" id="p-actif" ${p.actif!==false?'checked':''}>Proposer ce produit dans les nouveaux devis</label>
   <p class="err" id="p-err" hidden></p>
   <div class="dlg-f"><button class="btn" type="button" data-act="dlg-close">Annuler</button><button class="btn primary" type="button" data-act="prod-save" data-id="${esc(id||'')}">${id?'Enregistrer':'Ajouter au catalogue'}</button></div>`);
-}
-function prodCalc(ht){
-  if (ht==='' || ht==null || !(+ht >= 0)) return "Saisissez le prix de la liste : le prix HT est calculé en retirant l'AIB ("+(+cfg().aib||0)+" %). Le devis ajoute ensuite l'AIB et la TVA.";
-  const h = +ht, a = r2(h*(+cfg().aib||0)/100), t = r2(h*(+cfg().tva||0)/100);
-  return 'Pour une pièce : HT '+fP(h)+' + AIB '+fP(a)+' + TVA '+fP(t)+' = <b>'+fP(r2(h+a+t))+'</b> à payer. Prix TVAC sans AIB : '+fP(r2(h+t))+'.';
 }
 function confirmDlg(){
   const d = S.draft, n = nextNum('OF', S.ordres);
@@ -964,14 +1069,14 @@ function mailText(kind){
   if (kind==='invit'){
     const u = S.invRec || {};
     return {to: u.email||'', subject: `Accès à la plateforme ERP — ${c.societe}`,
-      body: `Bonjour ${u.nom||''},\n\nVotre compte sur la plateforme ERP de ${c.societe} (devis, ordres de fabrication, livraisons) est créé, avec le rôle : ${ROLES[u.role]||''}.\n\nAdresse du site : ${APP_URL}\nIdentifiant : ${u.email||''}\nMot de passe provisoire : communiqué séparément.\n\nÀ la première connexion, changez votre mot de passe : sur l'écran de connexion, saisissez votre e-mail puis cliquez sur « Mot de passe oublié ? ».`+sign};
+      body: `Bonjour ${u.nom||''},\n\nVous avez accès à la plateforme ERP de ${c.societe} (devis, ordres de fabrication, livraisons) avec le rôle : ${ROLES[u.role]||''}.\n\nPour l'ouvrir :\n1. Connectez-vous à claude.ai avec l'adresse e-mail ${u.email||'de votre compte'} (créez un compte si besoin).\n2. Ouvrez ce lien : ${APP_URL}\n\nSi la page indique que vous n'avez pas accès, répondez à ce message : l'accès est activé par un administrateur.`+sign};
   }
   if (kind==='devis'){
     const d = S.draft, t = totals(d);
     return {to: d.client.email||'', subject: `Devis ${d.numero} — ${c.societe}`,
       body: `Bonjour,\n\nVeuillez trouver notre devis n° ${d.numero} du ${fDate(d.date)}, valable jusqu'au ${fDate(d.validite)}.\n\n`+
         d.lignes.filter(l => +l.qte>0).map(l => `• ${fNum(l.qte)} ${l.unite||''} — ${l.designation} à ${fF(l.pu)} : ${fF(l.qte*l.pu)}`).join('\n')+
-        `\n\nTotal HT : ${fF(t.ht)}`+(t.rem?` (remise de ${+d.remise} % incluse)`:'')+(t.aib?`\nAIB ${t.aibRate} % : ${fF(t.aib)}`:'')+(d.tvaOn?`\nTVA ${+d.tva} % : ${fF(t.tva)}`:'')+`\nTotal TTC : ${fF(t.ttc)}`+
+        (d.livOn?`\n• Livraison${d.livLieu?' ('+d.livLieu+')':''} : ${fF(t.liv)}`:'')+`\n\nTotal HT : ${fF(t.ht)}`+(t.rem?` (remise de ${+d.remise} % incluse)`:'')+(t.aib?`\nAIB ${t.aibRate} % : ${fF(t.aib)}`:'')+(d.tvaOn?`\nTVA ${+d.tva} % : ${fF(t.tva)}`:'')+`\nTotal TTC : ${fF(t.ttc)}`+
         (d.notes?`\n\n${d.notes}`:'')+`\n\nNous restons à votre disposition pour toute précision.`+sign};
   }
   const o = S.ordres.find(x => x.id===S.ofId);
@@ -997,21 +1102,80 @@ function mailLink(){ const a = $('#m-link'), g = $('#m-gmail'); if (!a) return;
   a.href = 'mailto:'+encodeURIComponent($('#m-to').value.trim()).replace(/%40/g,'@')+'?subject='+encodeURIComponent($('#m-sub').value)+'&body='+encodeURIComponent($('#m-body').value); }
 
 /* ---------- PDF ---------- */
-const pdfSafe = s => String(s ?? '').replace(/[   ]/g,' ').replace(/[–—−]/g,'-').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/•/g,'-').replace(/œ/g,'oe').replace(/Œ/g,'OE').replace(/[^\x00-\xff]/g,'');
-function makePdf(kind, d){
-  const doc = new window.jspdf.jsPDF({unit:'mm', format:'a4'}), c = cfg(), W = 210, M = 16, R = W-M; let y = 20;
+const pdfSafe = s => String(s ?? '').replace(/[   ]/g,' ').replace(/[–—−‐‑]/g,'-').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/•/g,'-').replace(/œ/g,'oe').replace(/Œ/g,'OE').replace(/[^\x00-\xff]/g,'');
+function pdfFrame(doc, sousTitre){
+  const c = cfg(), W = 210, M = 16, R = W-M, n = doc.getNumberOfPages(), grey = [86,78,73];
+  const T = (s, x, yy, o) => doc.text(pdfSafe(s), x, yy, o||{});
+  const font = (st, sz, col) => { doc.setFont('helvetica', st); doc.setFontSize(sz); doc.setTextColor(...(col||[28,22,19])); };
+  const foot = [[c.societe, c.capital && 'SARL au capital de '+c.capital, c.rccm && 'RCCM '+c.rccm, c.ifu && 'IFU '+c.ifu].filter(Boolean).join(' - '),
+    [c.siege && 'Siege : '+c.siege, c.usine && 'Exploitation : '+c.usine].filter(Boolean).join(' - '), [c.tel && 'Tel. : '+c.tel, c.email && 'E-mail : '+c.email].filter(Boolean).join(' - ')].filter(Boolean);
+  for (let p = 1; p <= n; p++){
+    doc.setPage(p); doc.setFillColor(168,64,29);
+    [[0,0,17],[19,0,17],[0,9.5,7.5],[9.5,9.5,17],[28.5,9.5,7.5],[0,19,17],[19,19,17]].forEach(([bx,by,bw]) => doc.roundedRect(M+bx*.36, 10+by*.36, bw*.36, 7*.36, .3, .3, 'F'));
+    font('bold', 16, [168,64,29]); T('NATURE BRIQUE', M+16, 16.5);
+    font('normal', 8, grey); T(sousTitre, M+16, 21);
+    doc.setDrawColor(168,64,29); doc.setLineWidth(.6); doc.line(M, 26, R, 26);
+    doc.setLineWidth(.3); doc.line(M, 276-(foot.length-1)*3.6-4, R, 276-(foot.length-1)*3.6-4);
+    font('normal', 7.2, grey); foot.forEach((s, i) => T(s, W/2, 276-(foot.length-1)*3.6+i*3.6, {align:'center'}));
+    T('Page '+p+' sur '+n, R, 291, {align:'right'});
+  }
+}
+// Bon de livraison : deux exemplaires identiques à faire signer (un pour le client, un pour Nature Brique)
+function makeBlPdf(d){
+  const doc = new window.jspdf.jsPDF({unit:'mm', format:'a4'}), W = 210, M = 16, R = W-M;
   const T = (s, x, yy, o) => doc.text(pdfSafe(s), x, yy, o||{});
   const font = (st, sz, col) => { doc.setFont('helvetica', st); doc.setFontSize(sz); doc.setTextColor(...(col||[28,22,19])); };
   const wrap = (s, w) => doc.splitTextToSize(pdfSafe(s), w);
-  font('bold', 14, [168,64,29]); T(c.societe, M, y);
+  ['Exemplaire client', 'Exemplaire Nature Brique'].forEach((ex, k) => {
+    if (k) doc.addPage(); let y = 36;
+    font('bold', 15); T('BON DE LIVRAISON', R, y, {align:'right'});
+    font('normal', 10); let yr = y+7; T('N° '+d.numero, R, yr, {align:'right'}); yr += 5;
+    font('normal', 9, [86,78,73]); T('Date : '+fDate(d.date), R, yr, {align:'right'}); yr += 4.5;
+    T('Ordre : '+(d.ordre.numero||'-')+(d.ordre.devisNumero?'  |  Devis : '+d.ordre.devisNumero:''), R, yr, {align:'right'}); yr += 4.5;
+    font('bold', 8.5, d.totale?[47,110,58]:[168,100,20]); T(d.totale ? 'LIVRAISON TOTALE - COMMANDE SOLDEE' : 'LIVRAISON PARTIELLE', R, yr, {align:'right'}); yr += 4.5;
+    font('italic', 8, [125,117,111]); T(ex, M, y+7);
+    y = yr+1; doc.setDrawColor(168,64,29); doc.setLineWidth(.6); doc.line(M, y, R, y); y += 8;
+    const top = y; font('bold', 8, [125,117,111]); T('CLIENT', M, y); T('LIVRAISON', 112, y); y += 5;
+    font('bold', 11); T(d.client.nom||'-', M, y); let y2 = y; y += 5; font('normal', 9.5, [86,78,73]);
+    for (const s of [d.client.adresse, d.client.tel].filter(Boolean)) for (const part of wrap(s, 90)){ doc.text(part, M, y); y += 4.5; }
+    for (const s of [d.lieu && 'Lieu : '+d.lieu, d.transport && 'Transport : '+d.transport, d.vehicule && 'Vehicule / chauffeur : '+d.vehicule].filter(Boolean)) for (const part of wrap(s, R-112)){ doc.text(part, 112, y2); y2 += 4.5; }
+    y = Math.max(y, y2, top+10) + 5;
+    const cols = [['Réf.', M, 'l'], ['Désignation', M+22, 'l'], ['Unité', 100, 'l'], ['Commandé', 132, 'r'], ['Livré avant', 152, 'r'], ['Livré ce jour', 174, 'r'], ['Reste', R, 'r']];
+    const headRow = () => { doc.setFillColor(243,225,216); doc.rect(M, y-5, R-M, 7.5, 'F'); font('bold', 8.2); cols.forEach(([t,x,al]) => T(t, al==='r'?x:x+1.5, y, {align: al==='r'?'right':'left'})); y += 7; };
+    headRow();
+    for (const l of d.lignes){
+      const des = wrap(l.designation, 60), h = Math.max(6.5, des.length*4.2+2.3);
+      if (y+h > 230){ doc.addPage(); y = 38; headRow(); }
+      font('normal', 9.3); T(l.ref||'', M+1.5, y); doc.text(des, M+23.5, y); T(l.unite||'', 101.5, y);
+      T(fNum(l.cmd), 132, y, {align:'right'}); T(fNum(l.prec), 152, y, {align:'right'}); font('bold', 9.3); T(fNum(l.ici), 174, y, {align:'right'}); font('normal', 9.3); T(fNum(l.reste), R, y, {align:'right'});
+      y += h-2; doc.setDrawColor(218,219,212); doc.setLineWidth(.2); doc.line(M, y, R, y); y += 5;
+    }
+    font('bold', 9.5); T('Total livré ce jour : '+fNum(d.lignes.reduce((a,l)=>a+l.ici,0))+' unité(s)', R, y+1, {align:'right'}); y += 6;
+    if (!d.totale){ font('normal', 9, [86,78,73]); T('Reste à livrer sur la commande après ce bon : '+fNum(d.resteTot)+' unité(s)', R, y, {align:'right'}); y += 5; }
+    if (d.note){ y += 3; font('bold', 8, [125,117,111]); T('OBSERVATIONS', M, y); y += 5; font('normal', 9.5, [86,78,73]); for (const part of wrap(d.note, 178)){ doc.text(part, M, y); y += 4.5; } }
+    if (y > 222){ doc.addPage(); y = 38; }
+    y += 8; font('normal', 8.3, [86,78,73]);
+    for (const part of wrap("Le client reconnaît avoir reçu les produits ci-dessus en bon état et en quantité conforme, sauf réserves écrites ci-dessous (article 8 des conditions générales de vente). Toute réclamation doit être formulée par écrit sous 24 heures.", 178)){ doc.text(part, M, y); y += 3.9; }
+    y += 3; font('bold', 8, [125,117,111]); T('RÉSERVES DU CLIENT', M, y); y += 2; doc.setDrawColor(200,192,185); doc.setLineWidth(.3); doc.rect(M, y, R-M, 14); y += 22;
+    font('normal', 9, [86,78,73]); T('Livré par (nom et signature)', M, y); T('Reçu par le client (nom, date, signature)', R, y, {align:'right'});
+  });
+  pdfFrame(doc, 'Bon de livraison - Briques et elements en terre cuite');
+  return doc.output('arraybuffer');
+}
+function makePdf(kind, d){
+  if (kind==='bl') return makeBlPdf(d);
+  const doc = new window.jspdf.jsPDF({unit:'mm', format:'a4'}), c = cfg(), W = 210, M = 16, R = W-M; let y = 36;
+  const T = (s, x, yy, o) => doc.text(pdfSafe(s), x, yy, o||{});
+  const font = (st, sz, col) => { doc.setFont('helvetica', st); doc.setFontSize(sz); doc.setTextColor(...(col||[28,22,19])); };
+  const wrap = (s, w) => doc.splitTextToSize(pdfSafe(s), w);
   font('bold', kind==='devis'?18:13); T(kind==='devis'?'DEVIS':'ORDRE DE FABRICATION', R, y, {align:'right'});
-  font('normal', 8.5, [86,78,73]); let yl = y+5.5;
-  for (const line of [c.siege && 'Siège : '+c.siege, c.usine && 'Usine : '+c.usine, [c.tel,c.email].filter(Boolean).join('  |  ')].filter(Boolean)) for (const part of wrap(line, 100)){ doc.text(part, M, yl); yl += 4; }
+  font('normal', 8.5, [86,78,73]); let yl = y;
+  yl += 1;
   font('normal', 10); let yr = y+7; T('N° '+d.numero, R, yr, {align:'right'}); yr += 5;
   font('normal', 9, [86,78,73]); T((kind==='devis'?'Date : ':'Émis le : ')+fDate(d.date), R, yr, {align:'right'}); yr += 4.5;
   T(kind==='devis' ? 'Valable jusqu\'au : '+fDate(d.validite) : 'Livraison prévue : '+fDate(d.echeance), R, yr, {align:'right'}); yr += 4.5;
   if (kind==='of'){ T('Devis : '+(d.devisNumero||'-')+(d.priorite==='urgente'?'   URGENT':''), R, yr, {align:'right'}); yr += 4.5; }
-  y = Math.max(yl, yr)+3; doc.setDrawColor(168,64,29); doc.setLineWidth(.6); doc.line(M, y, R, y); y += 8;
+  y = Math.max(yl, yr)+1; doc.setDrawColor(168,64,29); doc.setLineWidth(.6); doc.line(M, y, R, y); y += 8;
   font('bold', 8, [125,117,111]); T('CLIENT', M, y); y += 5; font('bold', 11); T(d.client.nom||'-', M, y); y += 5;
   font('normal', 9.5, [86,78,73]);
   for (const s of [d.client.adresse, [d.client.tel, d.client.email].filter(Boolean).join('  |  '), d.client.ifu && 'IFU : '+d.client.ifu].filter(Boolean)) for (const part of wrap(s, 178)){ doc.text(part, M, y); y += 4.5; }
@@ -1024,32 +1188,134 @@ function makePdf(kind, d){
   headRow();
   for (const l of d.lignes.filter(l => (+l.qte||0) > 0 || String(l.designation||'').trim())){
     const des = wrap(l.designation, dw), h = Math.max(6.5, des.length*4.2+2.3);
-    if (y+h > 272){ doc.addPage(); y = 22; headRow(); }
+    if (y+h > 262){ doc.addPage(); y = 38; headRow(); }
     font('normal', 9.5); const q = +l.qte||0;
     T(l.ref||'', M+1.5, y); doc.text(des, M+25.5, y);
     if (kind==='devis'){ T(fNum(q), 120, y, {align:'right'}); T(l.unite||'', 124.5, y); T(fNum(l.pu), 164, y, {align:'right'}); T(fNum(q*(+l.pu||0)), R, y, {align:'right'}); }
     else { const s = ofLine(d, l.pid); T(l.unite||'', 113.5, y); T(fNum(q), 150, y, {align:'right'}); T(fNum(s.fab), 172, y, {align:'right'}); T(fNum(s.liv), R, y, {align:'right'}); }
     y += h-2; doc.setDrawColor(218,219,212); doc.setLineWidth(.2); doc.line(M, y, R, y); y += 5;
   }
-  if (y > 225){ doc.addPage(); y = 22; }
+  if (y > 215){ doc.addPage(); y = 38; }
   if (kind==='devis'){
     const t = totals(d); y += 2;
     const rowT = (lab, val, bold) => { font(bold?'bold':'normal', bold?11:9.5); T(lab, 150, y, {align:'right'}); T(val, R, y, {align:'right'}); y += bold?7:5.5; };
-    rowT('Sous-total HT', fNum(t.st)+' F CFA'); if (t.rem) rowT('Remise '+(+d.remise)+' %', '- '+fNum(t.rem)+' F CFA');
+    rowT('Sous-total HT', fNum(t.st)+' F CFA'); if (t.rem) rowT('Remise '+(+d.remise)+' %', '- '+fNum(t.rem)+' F CFA'); if (d.livOn) rowT('Livraison'+(d.livLieu?' ('+String(d.livLieu).trim().slice(0,38)+')':''), fNum(t.liv)+' F CFA');
     rowT('Total HT', fNum(t.ht)+' F CFA'); if (d.aibOn!==false) rowT('AIB '+t.aibRate+' %', fNum(t.aib)+' F CFA'); if (d.tvaOn) rowT('TVA '+(+d.tva)+' %', fNum(t.tva)+' F CFA');
     y += 1; rowT('TOTAL TTC', fNum(t.ttc)+' F CFA', true);
   }
-  const block = (title, txt) => { if (!txt) return; if (y > 250){ doc.addPage(); y = 22; } y += 4; font('bold', 8, [125,117,111]); T(title, M, y); y += 5; font('normal', 9.5, [86,78,73]); for (const part of wrap(txt, 178)){ if (y > 280){ doc.addPage(); y = 22; } doc.text(part, M, y); y += 4.5; } };
+  const block = (title, txt) => { if (!txt) return; if (y > 240){ doc.addPage(); y = 38; } y += 4; font('bold', 8, [125,117,111]); T(title, M, y); y += 5; font('normal', 9.5, [86,78,73]); for (const part of wrap(txt, 178)){ if (y > 262){ doc.addPage(); y = 38; } doc.text(part, M, y); y += 4.5; } };
   if (kind==='devis'){ block('NOTES ET CONDITIONS', d.notes); block('MENTIONS', c.mentions); } else block("INSTRUCTIONS POUR L'USINE", d.instructions);
-  if (y > 255){ doc.addPage(); y = 22; }
+  if (y > 245){ doc.addPage(); y = 38; }
   y += 12; font('normal', 9, [86,78,73]);
   T(kind==='devis' ? 'Bon pour accord, le client (date et signature)' : 'Visa du responsable de production', M, y); T(kind==='devis' ? 'Pour '+c.societe : 'Visa de la direction', R, y, {align:'right'});
+  const cgv = kind==='devis' && c.cgvAuto!==false ? String(c.cgv||'').trim() : '';
+  if (cgv){
+    y += 22; font('italic', 8, [86,78,73]);
+    for (const part of wrap("Le client reconnaît avoir pris connaissance des conditions générales de vente jointes au présent devis et les accepter sans réserve.", 178)){ if (y > 262) break; doc.text(part, M, y); y += 3.8; }
+    doc.addPage(); y = 34;
+    font('bold', 12, [168,64,29]); T('CONDITIONS GÉNÉRALES DE VENTE', W/2, y, {align:'center'}); y += 4.5;
+    font('normal', 8, [86,78,73]); T('Annexées au devis N° '+d.numero+' du '+fDate(d.date), W/2, y, {align:'center'}); y += 6;
+    const gap = 6, cw = (R-M-gap)/2, top = y, bot = 258; let col = 0, x = M;
+    const next = () => { if (col===0){ col = 1; x = M+cw+gap; y = top; } else { doc.addPage(); col = 0; x = M; y = 34; } };
+    for (const raw of cgv.split(/\r?\n/)){
+      const s = raw.trim(); if (!s){ y += 1.5; continue; }
+      const title = /^article\b/i.test(s);
+      if (title){ font('bold', 7.6, [28,22,19]); if (y+9 > bot) next(); else if (y > top) y += 1.8; }
+      else font('normal', 7, [60,54,50]);
+      for (const part of wrap(s, cw)){ if (y > bot) next(); doc.text(part, x, y); y += title ? 3.5 : 3.05; }
+      y += title ? 0.3 : 1;
+    }
+  }
+  const n = doc.getNumberOfPages(), grey = [86,78,73];
+  const foot = [[c.societe, c.capital && 'SARL au capital de '+c.capital, c.rccm && 'RCCM '+c.rccm, c.ifu && 'IFU '+c.ifu].filter(Boolean).join(' - '),
+    [c.siege && 'Siege : '+c.siege, c.usine && 'Exploitation : '+c.usine].filter(Boolean).join(' - '), [c.tel && 'Tel. : '+c.tel, c.email && 'E-mail : '+c.email].filter(Boolean).join(' - ')].filter(Boolean);
+  for (let p = 1; p <= n; p++){
+    doc.setPage(p);
+    doc.setFillColor(168,64,29);
+    [[0,0,17],[19,0,17],[0,9.5,7.5],[9.5,9.5,17],[28.5,9.5,7.5],[0,19,17],[19,19,17]].forEach(([bx,by,bw]) => doc.roundedRect(M+bx*.36, 10+by*.36, bw*.36, 7*.36, .3, .3, 'F'));
+    font('bold', 16, [168,64,29]); T('NATURE BRIQUE', M+16, 16.5);
+    font('normal', 8, grey); T(kind==='devis' ? 'Devis - Briques et elements en terre cuite' : 'Ordre de fabrication - Briques et elements en terre cuite', M+16, 21);
+    doc.setDrawColor(168,64,29); doc.setLineWidth(.6); doc.line(M, 26, R, 26);
+    doc.setLineWidth(.3); doc.line(M, 276-(foot.length-1)*3.6-4, R, 276-(foot.length-1)*3.6-4);
+    font('normal', 7.2, grey); foot.forEach((s, i) => T(s, W/2, 276-(foot.length-1)*3.6+i*3.6, {align:'center'}));
+    T('Page '+p+' sur '+n, R, 291, {align:'right'});
+  }
   return doc.output('arraybuffer');
 }
+const b64 = buf => { const a = new Uint8Array(buf); let s = ''; for (let i = 0; i < a.length; i += 8192) s += String.fromCharCode.apply(null, a.subarray(i, i+8192)); return btoa(s); };
+const mailList = s => String(s||'').split(/[,;\s]+/).filter(x => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x));
+// Envoi automatique : écrit un message dans la collection « mail » (extension Firebase « Trigger Email »), qui l'expédie avec le PDF en pièce jointe.
+async function autoSendOF(of, ofId){
+  const c = cfg(), to = mailList(c.emailAtelier);
+  if (!db || c.envoiAuto===false || !to.length || !window.jspdf) return false;
+  const saved = S.ofId; S.ofId = ofId; let m; try { S.ordres.some(x => x.id===ofId) || S.ordres.push({id: ofId, ...of}); m = mailText('of'); } finally { S.ofId = saved; }
+  const msg = {subject: m.subject, text: m.body, attachments: [{filename: of.numero+'.pdf', content: b64(makePdf('of', of)), encoding: 'base64'}]};
+  const doc = {to, message: msg, creeLe: new Date().toISOString(), ordre: of.numero};
+  const cc = mailList(c.emailCopie); if (cc.length) doc.cc = cc;
+  await settle(retry(() => db.collection('mail').doc('of-'+ofId+'-'+Date.now().toString(36)).set(doc)));
+  await updDoc('ordres', ofId, {envoi: {date: today(), a: to.join(', '), auto: true}});
+  return true;
+}
+// Impression : le PDF (devis + CGV) s'ouvre dans la fenêtre d'impression du navigateur
+function pdfData(kind){
+  if (kind==='devis') return S.draft;
+  if (kind==='bl'){ const o = S.blShow && S.ordres.find(x => x.id===S.blShow.oid), b = o && (o.livraisons||[]).find(x => x.id===S.blShow.id); return b ? blDoc(o, b) : null; }
+  return S.ordres.find(x => x.id===S.ofId);
+}
+function printPdf(kind){
+  const d = pdfData(kind); if (!d || !window.jspdf) return;
+  const url = URL.createObjectURL(new Blob([makePdf(kind, d)], {type:'application/pdf'}));
+  let f = document.getElementById('print-frame'); if (f) f.remove();
+  f = document.createElement('iframe'); f.id = 'print-frame'; f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+  f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch(e){ window.open(url, '_blank'); } };
+  f.src = url; document.body.appendChild(f);
+  setTimeout(() => URL.revokeObjectURL(url), 600000);
+}
 async function savePdf(kind){
-  const d = kind==='devis' ? S.draft : S.ordres.find(x => x.id===S.ofId); if (!d || !S.dl || !window.jspdf) return;
+  const d = pdfData(kind); if (!d || !S.dl || !window.jspdf) return;
   try { await S.dl.save({filename: d.numero+'.pdf', data: makePdf(kind, d)}); toast('PDF enregistré : '+d.numero+'.pdf'); }
   catch(e){ if (e && e.code==='declined') return; console.error(e); toast(e && e.code==='rate_limited' ? "Un téléchargement est déjà en attente de votre accord." : "Le PDF n'a pas pu être enregistré sur cet appareil."); }
+}
+
+/* Export des devis pour la relance automatique (Claude lit ce fichier dans Nextcloud > Commercial_Devis > Export ERP) */
+async function exportDevis(){
+  if (!S.dl) return toast("L'export n'est pas disponible sur cet appareil.");
+  const q = v => '"' + String(v==null ? '' : v).replace(/"/g,'""').replace(/\r?\n/g,' ') + '"';
+  const jours = d => { const t = Date.parse(d||''); return isNaN(t) ? '' : Math.floor((Date.now()-t)/86400000); };
+  const lab = {brouillon:'Brouillon', valide:'Validé (envoyé, en attente du client)', confirme:'Confirmé', refuse:'Refusé'};
+  const head = ['Numéro','Statut','Code statut','Client','E-mail client','Téléphone','Date du devis','Validé le','Validité jusqu\'au','Jours depuis validation','Montant TTC (FCFA)','Ordre de fabrication','Notes'];
+  const rows = S.devis.slice().sort((a,b)=> String(b.numero||'').localeCompare(String(a.numero||''))).map(d => {
+    const c = d.client||{};
+    return [d.numero, lab[d.statut]||d.statut, d.statut, c.nom, c.email, c.tel, d.date, String(d.valideLe||'').slice(0,10), d.validite, d.statut==='valide' ? jours(d.valideLe) : '', totals(d).ttc, d.ofNumero, d.notes].map(q).join(';');
+  });
+  const csv = '\ufeff' + [head.map(q).join(';')].concat(rows).join('\r\n') + '\r\n';
+  const filename = 'ERP_devis_' + today() + '.csv';
+  try { await S.dl.save({filename, data: new Blob([csv], {type:'text/csv;charset=utf-8'})}); toast('Export enregistré : '+filename+' — déposez-le dans Nextcloud > Commercial_Devis > Export ERP'); }
+  catch(e){ if (e && e.code==='declined') return; console.error(e); toast("L'export n'a pas pu être enregistré sur cet appareil."); }
+}
+
+/* Export des commandes (ordres de fabrication) et des livraisons pour le suivi de production Excel : onglet « Commandes ERP » */
+async function exportCommandes(){
+  if (!S.dl) return toast("L'export n'est pas disponible sur cet appareil.");
+  const q = v => '"' + String(v==null ? '' : v).replace(/"/g,'""').replace(/\r?\n/g,' ') + '"';
+  const refOf = pid => { const p = S.produits.find(x => x.id===pid); return p && p.ref; };
+  const lab = {planifie:'À fabriquer', encours:'En fabrication', pret:'Fabriqué', livre:'Livré'};
+  const head = ['Type','N° ordre','N° devis','Client','Date','Échéance','Réf. produit','Désignation','Unité','Quantité','Statut ordre'];
+  const rows = [];
+  for (const o of S.ordres.slice().sort((a,b)=> String(a.numero||'').localeCompare(String(b.numero||'')))){
+    const st = lab[ofStats(o).st] || '', cl = o.client&&o.client.nom, lines = new Map((o.lignes||[]).map(l => [l.pid, l]));
+    for (const l of o.lignes||[])
+      rows.push([q('Commande'), q(o.numero), q(o.devisNumero), q(cl), q(o.date), q(o.echeance), q(refOf(l.pid) || l.ref || ''), q(l.designation), q(l.unite), +l.qte||0, q(st)].join(';'));
+    for (const m of o.mouvements||[]){
+      if (m.type!=='liv') continue;
+      const l = lines.get(m.pid) || {};
+      rows.push([q('Livraison'), q(o.numero), q(o.devisNumero), q(cl), q(m.date), q(''), q(refOf(m.pid) || l.ref || ''), q(l.designation), q(l.unite), +m.qte||0, q(st)].join(';'));
+    }
+  }
+  const csv = '\ufeff' + [head.map(q).join(';')].concat(rows).join('\r\n') + '\r\n';
+  const filename = 'ERP_commandes_' + today() + '.csv';
+  try { await S.dl.save({filename, data: new Blob([csv], {type:'text/csv;charset=utf-8'})}); toast('Export enregistré : '+filename+' — laissez-le dans Téléchargements : le suivi de production sera mis à jour automatiquement'); }
+  catch(e){ if (e && e.code==='declined') return; console.error(e); toast("L'export n'a pas pu être enregistré sur cet appareil."); }
 }
 
 /* ---------- actions ---------- */
@@ -1057,6 +1323,9 @@ const ACT = {
   nav(el){ go(el.dataset.v); },
   set(el){ const k = el.dataset.k, v = el.dataset.val; S[k] = k==='periode' ? +v : v; render(); },
   'new-devis'(){ newDevis(); },
+  'devis-export'(){ exportDevis(); },
+  'of-export'(){ exportCommandes(); },
+  'prix-gros-reprise'(){ run(async () => { const now = new Date().toISOString(); let n = 0; for (const p of S.produits){ if (hasGros(p)) continue; await updDoc('produits', p.id, {prixGros: Math.round(+p.prix||0), majLe: now}); n++; } toast(n+' prix repris comme prix « gros projets ». Saisissez maintenant les prix « petits projets ».'); }); },
   'open-devis'(el){ openDevis(el.dataset.id); },
   'open-of'(el){ S.ofId = el.dataset.id; S.mv = null; S.draft = null; S.draftId = null; go('ordres', true); },
   'line-add'(){ S.draft.lignes.push(blankLine()); render(); const n = $('#l-p-'+(S.draft.lignes.length-1)); if (n) n.focus(); },
@@ -1074,11 +1343,43 @@ const ACT = {
         lignes: d.lignes.filter(l => (+l.qte||0) > 0).map((l,i) => ({pid: l.pid || 'libre-'+i, ref: l.ref||'', designation: l.designation, unite: l.unite||'', qte: +l.qte})), mouvements: [], creeLe: now};
       await setDoc('ordres', ofId, of);
       await devisPersist({statut:'confirme', ofId, ofNumero: numero, confirmeLe: now});
-      closeDlg(); S.draft = null; S.draftId = null; S.ofId = ofId; S.mv = null; go('ordres', true); toast('Ordre de fabrication '+numero+' émis');
+      let auto = false; try { auto = await autoSendOF(of, ofId); } catch(e){ console.error(e); }
+      closeDlg(); S.draft = null; S.draftId = null; S.ofId = ofId; S.mv = null; go('ordres', true); toast('Ordre de fabrication '+numero+' émis'+(auto ? ' et envoyé par e-mail aux responsables' : ''));
     });
   },
   'devis-dup'(){ const d = clone(S.draft), c = cfg(); Object.assign(d, {numero: nextNum('DEV', S.devis), date: today(), validite: addDays(today(), +c.validite||30), statut:'brouillon'}); for (const k of ['ofId','ofNumero','confirmeLe','valideLe','creeLe','majLe','exemple']) delete d[k]; S.draft = d; S.draftId = null; render(); window.scrollTo(0,0); toast('Copie créée : vérifiez puis enregistrez'); },
   'devis-del'(el){ if (!armed(el)) return; run(async () => { await delDoc('devis', S.draftId); toast('Devis supprimé'); go('devis'); }); },
+  'bl-new'(el){ blStart(el.dataset.id); },
+  'bl-cancel'(){ const oid = S.bl && S.bl.oid; S.bl = null; render(); window.scrollTo(0,0); },
+  'bl-open'(el){ S.bl = null; S.blShow = {oid: el.dataset.val, id: el.dataset.id}; go('livraisons', true); },
+  'bl-tout'(){ const o = S.ordres.find(x => x.id===S.bl.oid); if (!o) return; const r = ofReste(o); let court = 0;
+    S.bl.q = r.map(x => { if (x.dispo < x.reste) court++; return x.reste ? Math.min(x.reste, x.dispo) : ''; });
+    if (court) toast("Stock fabriqué insuffisant pour "+court+" produit(s) : seule la quantité prête est proposée. Saisissez la fabrication pour livrer le reste."); render(); },
+  'bl-vider'(){ S.bl.q = []; render(); },
+  'bl-save'(){
+    const b = S.bl, o = S.ordres.find(x => x.id===b.oid), err = $('#bl-err'); const fail = m => { err.textContent = m; err.hidden = false; };
+    if (!o) return fail("Choisissez la commande à livrer."); if (!b.date) return fail("Indiquez la date de livraison.");
+    const r = ofReste(o), ls = [];
+    for (let i = 0; i < r.length; i++){ const q = Math.round(+b.q[i]||0), x = r[i]; if (!q) continue;
+      if (q < 0) return fail("Les quantités ne peuvent pas être négatives.");
+      if (q > x.reste) return fail(`${x.l.designation} : ${fNum(q)} saisi, mais il ne reste que ${fNum(x.reste)} à livrer sur la commande.`);
+      if (q > x.dispo) return fail(`${x.l.designation} : stock fabriqué insuffisant (${fNum(x.dispo)} prêt à livrer). Saisissez d'abord la fabrication dans l'ordre ${o.numero}.`);
+      ls.push({pid: x.l.pid, qte: q}); }
+    if (!ls.length) return fail("Indiquez au moins une quantité livrée.");
+    run(async () => {
+      const cur = S.ordres.find(x => x.id===o.id) || o, now = new Date().toISOString(), id = uid('b');
+      const numero = nextNum('BL', S.ordres.flatMap(x => x.livraisons||[]));
+      const lieu = String(b.lieu==null ? (($('#bl-lieu')||{}).value||'') : b.lieu).trim();
+      const hdr = {id, numero, date: b.date, lieu, transport: b.transport||'', vehicule: String(b.vehicule||'').trim(), note: String(b.note||'').trim(), creeLe: now, par: (S.me&&S.me.name)||''};
+      const mvs = ls.map(l => ({id: uid('m'), type:'liv', date: b.date, pid: l.pid, qte: l.qte, note: '', blId: id, creeLe: now}));
+      await updDoc('ordres', o.id, {livraisons: [...(cur.livraisons||[]), hdr], mouvements: [...(cur.mouvements||[]), ...mvs]});
+      const after = {...cur, livraisons: [...(cur.livraisons||[]), hdr], mouvements: [...(cur.mouvements||[]), ...mvs]}, reste = ofReste(after).reduce((a,x)=>a+x.reste,0);
+      S.bl = null; S.blShow = {oid: o.id, id}; render(); window.scrollTo(0,0);
+      toast('Bon '+numero+' enregistré : '+(reste ? 'livraison partielle, reste '+fNum(reste)+' à livrer' : 'livraison totale, commande soldée'));
+    });
+  },
+  'bl-del'(el){ if (!armed(el)) return; const {oid, id} = S.blShow||{}; run(async () => { const o = S.ordres.find(x => x.id===oid); if (!o) return;
+    await updDoc('ordres', o.id, {livraisons: (o.livraisons||[]).filter(b => b.id!==id), mouvements: (o.mouvements||[]).filter(m => m.blId!==id)}); S.blShow = null; toast('Bon de livraison supprimé : les quantités reviennent dans le reste à livrer'); render(); }); },
   'mv-type'(el){ S.mv.type = el.dataset.val; render(); },
   'mv-add'(){
     const o = S.ordres.find(x => x.id===S.ofId), mv = S.mv, q = Math.round(+mv.qte||0), err = $('#mv-err');
@@ -1087,42 +1388,31 @@ const ACT = {
     if (mv.type==='liv'){ const s = ofLine(o, mv.pid), dispo = s.fab - s.liv; if (q > dispo) return fail(`Stock fabriqué insuffisant : ${fNum(dispo)} unité(s) disponibles pour ce produit. Saisissez d'abord la fabrication.`); }
     run(async () => { const cur = S.ordres.find(x => x.id===o.id) || o; await updDoc('ordres', o.id, {mouvements: [...(cur.mouvements||[]), {id: uid('m'), type: mv.type, date: mv.date, pid: mv.pid, qte: q, note: String(mv.note||'').trim()}]}); S.mv = {type: mv.type, date: mv.date, pid: mv.pid, qte:'', note:''}; toast(mv.type==='liv' ? 'Livraison enregistrée' : 'Fabrication enregistrée'); render(); });
   },
-  'mv-del'(el){ if (!armed(el)) return; const oid = S.ofId, mid = el.dataset.id; run(async () => { const o = S.ordres.find(x => x.id===oid); if (!o) return; await updDoc('ordres', o.id, {mouvements: (o.mouvements||[]).filter(m => m.id!==mid)}); toast('Mouvement supprimé'); }); },
+  'mv-del'(el){ if (!armed(el)) return; const oid = S.ofId, mid = el.dataset.id; run(async () => { const o = S.ordres.find(x => x.id===oid); if (!o) return; const mvs = (o.mouvements||[]).filter(m => m.id!==mid); await updDoc('ordres', o.id, {mouvements: mvs, livraisons: (o.livraisons||[]).filter(b => mvs.some(m => m.blId===b.id))}); toast('Mouvement supprimé'); }); },
   'of-edit'(){ const o = S.ordres.find(x => x.id===S.ofId); if (o) ofEditDlg(o); },
   'of-save'(){ run(async () => { await updDoc('ordres', S.ofId, {echeance: $('#k-ech').value, priorite: $('#k-prio').value, instructions: $('#k-inst').value.trim()}); closeDlg(); toast('Ordre mis à jour'); }); },
   'of-del'(el){ if (!armed(el)) return; const o = S.ordres.find(x => x.id===S.ofId); run(async () => { await delDoc('ordres', o.id); if (o.devisId && S.devis.some(d => d.id===o.devisId)) await updDoc('devis', o.devisId, {statut:'valide', ofId:null, ofNumero:null}); toast('Ordre supprimé. Le devis revient à l\'état « Validé ».'); go('ordres'); }); },
   'prod-edit'(el){ prodDlg(el.dataset.id); },
   'user-edit'(el){ userDlg(el.dataset.id); },
-  'user-pick-old'(el){ const h = (window.__hits||[])[+el.dataset.i]; if (!h) return; S.uPick = {uid: h.id}; $('#u-nom').value = h.name || ''; if (h.email) $('#u-mail').value = h.email; $('#u-res').textContent = ''; $('#u-q').value = h.name || ''; $('#u-role').focus(); },
+  'user-pick'(el){ const h = (window.__hits||[])[+el.dataset.i]; if (!h) return; S.uPick = {uid: h.id}; $('#u-nom').value = h.name || ''; if (h.email) $('#u-mail').value = h.email; $('#u-res').textContent = ''; $('#u-q').value = h.name || ''; $('#u-role').focus(); },
   'user-save'(el){
     const err = $('#u-err'), nom = $('#u-nom').value.trim(), email = $('#u-mail').value.trim(), role = $('#u-role').value, actif = $('#u-actif').checked, edit = el.dataset.id;
+    const pwd = edit ? '' : ($('#u-pwd').value || '');
     const fail = m => { err.textContent = m; err.hidden = false; };
     if (!nom) return fail("Indiquez le nom de la personne.");
-    if (!edit && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail("Indiquez une adresse e-mail valide.");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail("Indiquez une adresse e-mail valide.");
+    if (!edit && pwd.length < 8) return fail("Le mot de passe provisoire doit avoir au moins 8 caractères.");
     if (!edit && S.utilisateurs.some(u => String(u.email||'').toLowerCase()===email.toLowerCase())) return fail("Cette adresse est déjà dans la liste.");
-    if (S.myRec && S.myRec.id===edit && (role!=='admin' || !actif) && !(S.me && S.me.isOwner)) return fail("Vous ne pouvez pas retirer vos propres droits d'administrateur.");
-    const pwd = $('#u-pwd') ? $('#u-pwd').value : '';
-    if (!edit && pwd.length < 8) return fail("Le mot de passe provisoire doit compter 8 caractères au moins.");
-    const old = S.utilisateurs.find(u => u.id===edit) || {}, now = new Date().toISOString();
-    const btn = el; btn.disabled = true;
-    (async () => {
-      try {
-        let id = edit;
-        if (!edit){
-          if (S.mode==='db'){
-            const sec = firebase.apps.find(a => a.name==='creation') || firebase.initializeApp(FB, 'creation');
-            const cr = await sec.auth().createUserWithEmailAndPassword(email, pwd); id = cr.user.uid; await sec.auth().signOut();
-          } else id = uid('u');
-        }
-        await setDoc('utilisateurs', id, {nom, email: edit ? (old.email||'') : email, uid: id, role, actif, creeLe: old.creeLe || now, majLe: now});
-        closeDlg(); toast(edit ? 'Utilisateur mis à jour' : 'Compte créé. Cliquez sur « Inviter » pour lui envoyer le lien.');
-      } catch(e){ console.error(e); btn.disabled = false; fail(e && /^auth\//.test(e.code||'') ? authMsg(e)+(e.code==='auth/email-already-in-use' ? " Si cette personne avait été retirée, supprimez son compte dans la console Firebase (Authentication), puis recréez-le ici." : '') : errMsg(e)); }
-    })();
+    if (S.myRec && S.myRec.id===edit && (role!=='admin' || !actif)) return fail("Vous ne pouvez pas retirer vos propres droits d'administrateur.");
+    run(async () => {
+      let id = edit; const old = S.utilisateurs.find(u => u.id===id) || {};
+      if (!edit){ try { id = await S.usr.createAccount(email, pwd); } catch(e){ fail(S.usr.errorMessage(e)); return; } }
+      const rec = {nom, email, role, actif, uid:id, creeLe: old.creeLe || new Date().toISOString(), majLe: new Date().toISOString()};
+      await setDoc('utilisateurs', id, rec); closeDlg(); toast(edit ? 'Utilisateur mis à jour' : 'Compte créé. Communiquez-lui son e-mail et son mot de passe provisoire.');
+    });
   },
-  'user-reset'(el){ const u = S.utilisateurs.find(x => x.id===el.dataset.id); if (!u || !u.email || !auth) return; auth.sendPasswordResetEmail(u.email).then(() => toast('E-mail de nouveau mot de passe envoyé à '+u.email), e => toast(authMsg(e))); },
-  logout(){ if (auth) auth.signOut().then(() => location.reload()); },
-  'user-del'(el){ if (S.myRec && S.myRec.id===el.dataset.id){ toast("Vous ne pouvez pas vous retirer vous-même de la liste."); return; } if (!armed(el)) return; run(async () => { await delDoc('utilisateurs', el.dataset.id); toast("Utilisateur retiré : il n'a plus accès aux données. Son identifiant reste dans la console Firebase (Authentication)."); }); },
-  'user-invite'(el){ S.invRec = S.utilisateurs.find(u => u.id===el.dataset.id); if (S.invRec) mailDlg('invit'); },
+  'user-del'(el){ if (S.myRec && S.myRec.id===el.dataset.id){ toast("Vous ne pouvez pas vous retirer vous-même de la liste."); return; } if (!armed(el)) return; run(async () => { await delDoc('utilisateurs', el.dataset.id); toast("Accès retiré : cette personne ne peut plus utiliser la plateforme."); }); },
+  'user-invite'(el){ const u = S.utilisateurs.find(x => x.id===el.dataset.id); if (!u || !u.email) return; run(async () => { await S.usr.resetPassword(u.email); toast("E-mail de réinitialisation du mot de passe envoyé à "+u.email); }); },
   'acces-demander'(){
     const me = S.me || {}; if (!me.id){ toast("Votre compte n'est pas identifiable par la plateforme."); return; }
     const nom = (($('#r-nom') && $('#r-nom').value) || me.name || '').trim() || 'Sans nom';
@@ -1138,11 +1428,6 @@ const ACT = {
     });
   },
   'req-no'(el){ if (!armed(el)) return; run(async () => { await delDoc('demandes', el.dataset.id); toast('Demande refusée'); }); },
-  'acces-toggle'(){
-    const next = !cfg().accesRestreint;
-    if (next && !(S.me && S.me.isOwner) && !S.myRec){ toast("Ajoutez-vous d'abord dans la liste : sinon vous perdriez votre propre accès."); return; }
-    run(async () => { await updDoc('config', 'societe', {accesRestreint: next}); toast(next ? "Accès limité aux utilisateurs de la liste" : "Accès ouvert à toute personne partagée"); });
-  },
   'client-edit'(el){ clientDlg(el.dataset.id, el.dataset.pick); },
   'client-save'(el){
     const nom = $('#k-nom').value.trim(), err = $('#k-err'), id = el.dataset.id || uid('c'), pick = el.dataset.pick;
@@ -1155,11 +1440,9 @@ const ACT = {
   'prod-save'(el){
     const nom = $('#p-nom').value.trim(), prix = +$('#p-prix').value, err = $('#p-err');
     if (!nom){ err.textContent = "Indiquez la désignation du produit."; err.hidden = false; return; }
-    if (!(prix >= 0) || $('#p-prix').value===''){ err.textContent = "Indiquez le prix de la liste ou le prix unitaire hors taxes."; err.hidden = false; return; }
-    const ref = $('#p-ref').value.trim();
-    if (ref && S.produits.some(p => p.id!==el.dataset.id && String(p.ref||'').trim().toLowerCase()===ref.toLowerCase())){ err.textContent = "Cette référence existe déjà dans le catalogue."; err.hidden = false; return; }
+    if (!(prix >= 0) || $('#p-prix').value===''){ err.textContent = "Indiquez le prix unitaire hors taxes."; err.hidden = false; return; }
     const id = el.dataset.id || uid('p');
-    run(async () => { await setDoc('produits', id, {ref: $('#p-ref').value.trim(), nom, format: $('#p-format').value.trim(), unite: $('#p-unite').value.trim() || 'pièce', prix: r2(prix), actif: $('#p-actif').checked, majLe: new Date().toISOString()}); closeDlg(); toast(el.dataset.id ? 'Produit mis à jour' : 'Produit ajouté au catalogue'); });
+    run(async () => { await setDoc('produits', id, {ref: $('#p-ref').value.trim(), nom, format: $('#p-format').value.trim(), unite: $('#p-unite').value.trim() || 'pièce', prix: Math.round(prix), prixGros: $('#p-prixgros').value==='' ? null : Math.max(0, Math.round(+$('#p-prixgros').value)), actif: $('#p-actif').checked, majLe: new Date().toISOString()}); closeDlg(); toast(el.dataset.id ? 'Produit mis à jour' : 'Produit ajouté au catalogue'); });
   },
   'prod-del'(el){ if (!armed(el)) return; run(async () => { await delDoc('produits', el.dataset.id); toast('Produit retiré du catalogue'); }); },
   'cfg-save'(){ run(async () => { const c = S.cfgDraft; c.tva = +c.tva||0; c.aib = +c.aib||0; c.validite = Math.max(1, Math.round(+c.validite||30)); await setDoc('config', 'societe', clone(c)); toast('Paramètres enregistrés'); }); },
@@ -1169,45 +1452,24 @@ const ACT = {
     if (all){ for (const d of S.produits.filter(d => d.exemple)) await delDoc('produits', d.id); for (const d of S.clients.filter(d => d.exemple)) await delDoc('clients', d.id); }
     toast("Données d'exemple supprimées"); render(); }); },
   'dlg-close'(){ closeDlg(); },
-  import(){
-    const f = $('#imp-file') && $('#imp-file').files[0], msg = $('#imp-msg'); if (!f){ msg.textContent = "Choisissez d'abord le fichier .json."; return; }
-    const rd = new FileReader();
-    rd.onload = async () => {
-      let data; try { data = JSON.parse(rd.result); } catch(e){ msg.textContent = "Ce fichier n'est pas un export valide."; return; }
-      const cols = ['produits','clients','devis','ordres','config'], writes = [];
-      for (const c of cols) for (const [id, v] of Object.entries(data[c]||{})) if (v && typeof v==='object') writes.push([c, id, v]);
-      if (!writes.length){ msg.textContent = "Aucune donnée reconnue dans ce fichier."; return; }
-      msg.textContent = 'Import de '+writes.length+' fiche(s)…';
-      try {
-        if (db){ for (let i=0;i<writes.length;i+=400){ const b = db.batch(); for (const [c,id,v] of writes.slice(i,i+400)) b.set(db.collection(c).doc(id), v); await b.commit(); } }
-        else for (const [c,id,v] of writes) localUpsert(c, id, v, false);
-        const n = k => writes.filter(w => w[0]===k).length;
-        S.impMsg = msg.textContent = 'Import terminé : '+n('produits')+' produit(s), '+n('clients')+' client(s), '+n('devis')+' devis, '+n('ordres')+' ordre(s), '+n('config')+' paramètre(s).'; toast('Données importées'); scheduleRender();
-      } catch(e){ console.error(e); msg.textContent = errMsg(e); }
-    };
-    rd.readAsText(f);
-  },
   mail(el){ mailDlg(el.dataset.kind); },
   'mail-copy'(){ const ta = $('#m-body'), txt = 'Objet : '+$('#m-sub').value+'\n\n'+ta.value; const fb = () => { ta.focus(); ta.select(); toast('Sélectionné : copiez avec Ctrl+C'); }; try { navigator.clipboard.writeText(txt).then(() => toast('Message copié'), fb); } catch(e){ fb(); } },
+  'of-autosend'(){ run(async () => { const o = S.ordres.find(x => x.id===S.ofId); if (!(await autoSendOF(o, o.id))) return toast("Envoi impossible : indiquez les responsables dans Paramètres."); toast('Ordre envoyé par e-mail aux responsables'); }); },
   'mail-done'(){ const to = $('#m-to').value.trim(); run(async () => { await updDoc('ordres', S.ofId, {envoi: {date: today(), a: to}}); closeDlg(); toast('Ordre marqué comme envoyé'); }); },
-  pdf(el){ savePdf(el.dataset.kind); }
+  pdf(el){ savePdf(el.dataset.kind); },
+  print(el){ printPdf(el.dataset.kind); }
 };
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el || el.disabled) return;
   if (el.tagName==='TR' && e.target.closest('button,a,input,select')) return;
   const f = ACT[el.dataset.act]; if (f){ e.preventDefault(); S.act = el.dataset.act+':'+(el.dataset.id||el.dataset.val||''); f(el, e); }
 });
-const ROOTS = {draft: () => S.draft, mv: () => S.mv, cfg: () => S.cfgDraft, ui: () => S};
+const ROOTS = {bl: () => S.bl, draft: () => S.draft, mv: () => S.mv, cfg: () => S.cfgDraft, ui: () => S};
 document.addEventListener('input', e => {
   const t = e.target;
   if (t.id==='m-to' || t.id==='m-sub' || t.id==='m-body') return mailLink();
   if (t.id==='u-q') return userSearch(t.value);
-  if (t.id==='p-liste' || t.id==='p-prix'){
-    const o = $(t.id==='p-liste' ? '#p-prix' : '#p-liste'), v = t.value;
-    if (o) o.value = v==='' ? '' : t.id==='p-liste' ? r2(+v/aibK()) : r2(+v*aibK());
-    const c = $('#p-calc'); if (c) c.innerHTML = prodCalc($('#p-prix').value);
-    return;
-  }
+  if (t.dataset.on==='bl-of'){ S.bl.oid = t.value; S.bl.q = []; S.bl.lieu = null; return render(); }
   if (t.dataset.on==='rq-field'){ (S.rq[t.dataset.id] = S.rq[t.dataset.id] || {})[t.dataset.f] = t.value; return; }
   if (t.dataset.on==='client-sel'){
     const c = S.clients.find(x => x.id===t.value); if (c) S.draft.client = {id:c.id, nom:c.nom||'', tel:c.tel||'', email:c.email||'', adresse:c.adresse||'', ifu:c.ifu||''};
@@ -1221,7 +1483,13 @@ document.addEventListener('input', e => {
   }
   if (t.dataset.on==='line-prod'){
     const l = S.draft.lignes[+t.dataset.i], p = S.produits.find(x => x.id===t.value);
-    if (p) Object.assign(l, {pid:p.id, ref:p.ref||'', designation: p.nom+(p.format?' '+p.format:''), unite:p.unite||'pièce', pu:+p.prix||0}); else l.pid = '';
+    if (p) Object.assign(l, {pid:p.id, ref:p.ref||'', designation: p.nom+(p.format?' '+p.format:''), unite:p.unite||'pièce', pu:prixOf(p, S.draft.grille)}); else l.pid = '';
+    return render();
+  }
+  if (t.dataset.on==='grille'){
+    const g = t.value==='gros' ? 'gros' : 'petits', d = S.draft; d.grille = g; let n = 0; const manque = [];
+    for (const l of d.lignes){ const p = S.produits.find(x => x.id===l.pid); if (!p) continue; l.pu = prixOf(p, g); n++; if (g==='gros' && !hasGros(p)) manque.push(p.ref||p.nom); }
+    toast(GRILLES[g]+' : '+n+' ligne(s) mise(s) au prix de la grille'+(manque.length ? ' — sans prix « gros projets », prix petits projets gardé pour : '+manque.join(', ') : ''));
     return render();
   }
   const b = t.dataset.bind; if (!b) return;
@@ -1235,11 +1503,12 @@ document.addEventListener('change', e => {
   const id = t.dataset.id, f = t.dataset.f, key = id+':'+f, p = S.produits.find(x => x.id===id); if (!p) return;
   const back = msg => { delete S.pedit[key]; toast(msg); render(); };
   let v = t.value.trim();
-  if (f==='prix'){ if (v==='' || !(+v >= 0)) return back('Indiquez un prix valide, en F CFA hors taxes.'); v = r2(v); }
+  if (f==='prix'){ if (v==='' || !(+v >= 0)) return back('Indiquez un prix valide, en F CFA hors taxes.'); v = Math.round(+v); }
+  if (f==='prixGros'){ if (v!=='' && !(+v >= 0)) return back('Indiquez un prix valide, en F CFA hors taxes, ou laissez vide.'); v = v==='' ? null : Math.round(+v); }
   if (f==='nom' && !v) return back('La désignation ne peut pas être vide.');
   if (String(p[f] ?? '')===String(v)){ delete S.pedit[key]; return; }
   S.act = 'prod-cell:'+key;
-  run(async () => { await updDoc('produits', id, {[f]: v, exemple: false, majLe: new Date().toISOString()}); delete S.pedit[key]; toast(f==='prix' ? 'Prix mis à jour : '+fP(v)+' HT' : 'Produit mis à jour'); });
+  run(async () => { await updDoc('produits', id, {[f]: v, exemple: false, majLe: new Date().toISOString()}); delete S.pedit[key]; toast(f==='prix' ? 'Prix petits projets mis à jour : '+fF(v) : f==='prixGros' ? (v==null ? 'Prix gros projets retiré' : 'Prix gros projets mis à jour : '+fF(v)) : 'Produit mis à jour'); });
 });
 dlg.addEventListener('click', e => { if (e.target === dlg) closeDlg(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) closeDlg(); });
@@ -1259,4 +1528,5 @@ render(); init();
 })();
 </script>
 
-</body></html>
+</body>
+</html>
